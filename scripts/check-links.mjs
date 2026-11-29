@@ -29,6 +29,11 @@ function resolveTarget(href) {
   return path.join(dist, clean);
 }
 
+// 站内绝对链接（以单个 / 开头）必须带 base 前缀，否则 Pages 部署后会跳到站点根导致 404。
+function isInternalAbsolute(href) {
+  return href.startsWith("/") && !href.startsWith("//");
+}
+
 async function main() {
   let htmlFiles = [];
   try {
@@ -40,13 +45,21 @@ async function main() {
 
   const missing = [];
   const checked = new Set();
+  const missingBase = new Set();
   for (const file of htmlFiles) {
     const html = await fs.readFile(file, "utf8");
     const hrefs = [...html.matchAll(/href="([^"]+)"/g)].map((m) => m[1]);
     for (const href of hrefs) {
-      if (!href.startsWith(base)) continue;
+      if (!isInternalAbsolute(href)) continue;
       const target = resolveTarget(href);
-      if (!target || checked.has(target)) continue;
+      if (!target) {
+        if (!missingBase.has(href)) {
+          missingBase.add(href);
+          missing.push(`${path.relative(dist, file)} -> ${href} (missing base prefix "${base}")`);
+        }
+        continue;
+      }
+      if (checked.has(target)) continue;
       checked.add(target);
       try {
         await fs.access(target);
@@ -76,15 +89,22 @@ async function main() {
   }
   let failures = 0;
   for (const url of urls) {
-    try {
-      const res = await fetch(url, { method: "HEAD", redirect: "follow" });
-      const ok = res.status >= 200 && res.status < 400;
-      console.log(`[check-links] ${ok ? "OK " : "BAD"} ${res.status} ${url}`);
-      if (!ok) failures++;
-    } catch (err) {
-      console.log(`[check-links] BAD ${url} (${err.message})`);
-      failures++;
+    // 源站偶发连接抖动（同一 URL 单测可稳定 200），重试 1 次再判失败，避免 CI 假阴性。
+    let ok = false;
+    let detail = "";
+    for (let attempt = 1; attempt <= 2; attempt++) {
+      try {
+        const res = await fetch(url, { method: "HEAD", redirect: "follow" });
+        ok = res.status >= 200 && res.status < 400;
+        detail = String(res.status);
+        if (ok) break;
+      } catch (err) {
+        detail = err.message;
+      }
+      if (attempt === 1) await new Promise((r) => setTimeout(r, 500));
     }
+    console.log(`[check-links] ${ok ? "OK " : "BAD"} ${detail} ${url}`);
+    if (!ok) failures++;
   }
   if (failures) process.exit(1);
 }
