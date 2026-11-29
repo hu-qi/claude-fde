@@ -16,7 +16,7 @@ In this course, you'll learn how to stop repeating yourself and start teaching C
 | --- | --- |
 | Position | Course 8 of 10 |
 | Lessons | 6 |
-| Video length | Not published by the source |
+| Estimated time | About 30 min |
 | Access | Lessons require a free Skilljar account and sign-in |
 | Source | [Introduction to agent skills](https://anthropic-partners.skilljar.com/path/claude-fde/introduction-to-agent-skills) |
 

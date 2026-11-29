@@ -20,9 +20,10 @@
     "Wire Skills into subagents and troubleshoot common issues"
   ],
   "lesson_count": 6,
-  "duration": null,
-  "duration_note_zh": "源站未公开",
-  "duration_note_en": "Not published by the source",
+  "duration_minutes": 30,
+  "duration_zh": "约 30 分钟",
+  "duration_en": "About 30 min",
+  "duration": "30 min",
   "access": "login-required",
   "outline_public": true,
   "curriculum": [

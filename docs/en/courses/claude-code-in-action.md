@@ -16,7 +16,7 @@ Claude Code in Action teaches you to run Claude past the quick task and trust th
 | --- | --- |
 | Position | Course 6 of 10 |
 | Lessons | 10 |
-| Video length | Not published by the source |
+| Estimated time | About 60 min |
 | Access | Lessons require a free Skilljar account and sign-in |
 | Source | [Claude Code in Action](https://anthropic-partners.skilljar.com/path/claude-fde/claude-code-in-action) |
 

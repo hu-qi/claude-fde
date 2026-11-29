@@ -16,7 +16,7 @@ order: 9
 | --- | --- |
 | 课程顺序 | 第 9 / 10 门 |
 | 课时数 | 7 |
-| 视频时长 | 源站未公开 |
+| 预计时长 | 约 40 分钟 |
 | 访问方式 | 课时需注册并登录 Skilljar（免费） |
 | 源站页面 | [Delivery Methodology](https://anthropic-partners.skilljar.com/path/claude-fde/delivery-methodology) |
 

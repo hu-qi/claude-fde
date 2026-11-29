@@ -16,7 +16,7 @@ This course provides comprehensive coverage of the Model Context Protocol (MCP),
 | --- | --- |
 | Position | Course 7 of 10 |
 | Lessons | 14 |
-| Video length | Not published by the source |
+| Estimated time | About 60 min |
 | Access | Lessons require a free Skilljar account and sign-in |
 | Source | [Introduction to Model Context Protocol](https://anthropic-partners.skilljar.com/path/claude-fde/introduction-to-model-context-protocol) |
 

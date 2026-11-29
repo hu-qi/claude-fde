@@ -77,7 +77,7 @@ test("course pages show the published duration instead of the missing-source not
     const en = read(`docs/en/courses/${slug}.md`);
     assert.ok(zh.includes(`约 ${c.duration_minutes} 分钟`), `${slug} zh page duration`);
     assert.ok(en.includes(`About ${c.duration_minutes} min`), `${slug} en page duration`);
-    assert.doesNotMatch(zh, /源站未公开/, `${slug} zh page still reports missing duration`);
+    assert.doesNotMatch(zh, /\| 预计时长 \| 源站未公开 \|/, `${slug} zh page still reports missing duration`);
   }
 });
 

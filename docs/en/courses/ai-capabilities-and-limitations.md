@@ -16,7 +16,7 @@ This course gives learners a working mental model of how modern generative AI sy
 | --- | --- |
 | Position | Course 1 of 10 |
 | Lessons | 14 |
-| Video length | Not published by the source |
+| Estimated time | About 60 min |
 | Access | Lessons require a free Skilljar account and sign-in |
 | Source | [AI Capabilities and Limitations](https://anthropic-partners.skilljar.com/path/claude-fde/ai-capabilities-and-limitations) |
 

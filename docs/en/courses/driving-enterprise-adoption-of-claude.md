@@ -16,7 +16,7 @@ Successfully implementing Claude for Enterprise requires strategic change manage
 | --- | --- |
 | Position | Course 10 of 10 |
 | Lessons | 14 |
-| Video length | Not published by the source |
+| Estimated time | About 60 min |
 | Access | Lessons require a free Skilljar account and sign-in |
 | Source | [Driving enterprise adoption of Claude](https://anthropic-partners.skilljar.com/path/claude-fde/driving-enterprise-adoption-of-claude) |
 

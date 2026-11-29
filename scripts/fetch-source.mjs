@@ -66,6 +66,49 @@ function extractCurriculum(html) {
   return items;
 }
 
+// 源站「学习路径页」的课程卡片公开标注了每门课的预计时长（如 “About 60 min”）。
+// 课程详情页本身不展示时长，因此时长只能从路径页解析，再按课程标题回填到各课程记录。
+function normalizeTitle(s = "") {
+  return decode(s).toLowerCase().replace(/\s+/g, " ").trim();
+}
+
+function extractPathDurations(html) {
+  const durations = new Map();
+  const cards = html.matchAll(
+    /<a class="course"[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g
+  );
+  for (const [, href, body] of cards) {
+    const titleMatch = body.match(/<h4>(.*?)<\/h4>/);
+    const descMatch = body.match(/<p>(.*?)<\/p>/);
+    if (!titleMatch || !descMatch) continue;
+    const minutesMatch = decode(descMatch[1]).match(/about\s+(\d+)\s*min/i);
+    if (!minutesMatch) continue;
+    const title = normalizeTitle(titleMatch[1]);
+    if (!title) continue;
+    durations.set(title, Number(minutesMatch[1]));
+    const slug = href.split("/").pop();
+    if (slug) durations.set(`slug:${slug}`, Number(minutesMatch[1]));
+  }
+  return durations;
+}
+
+function durationFields(minutes) {
+  if (!Number.isFinite(minutes) || minutes <= 0) {
+    return {
+      duration_minutes: null,
+      duration_zh: "源站未公开",
+      duration_en: "Not published by the source",
+      duration: null
+    };
+  }
+  return {
+    duration_minutes: minutes,
+    duration_zh: `约 ${minutes} 分钟`,
+    duration_en: `About ${minutes} min`,
+    duration: `${minutes} min`
+  };
+}
+
 function extractMeta(html) {
   const title = decode((html.match(/<title>(.*?)<\/title>/) || [])[1] || "");
   const text = html
@@ -93,6 +136,7 @@ async function main() {
   const fetchedAt = new Date().toISOString();
   const pathHtml = await getHtml(PATH_URL);
   const pathTitle = decode((pathHtml.match(/<title>(.*?)<\/title>/) || [])[1] || "Claude Forward Deployed Engineer");
+  const pathDurations = extractPathDurations(pathHtml);
 
   await fs.mkdir(path.join(root, "data", "courses"), { recursive: true });
 
@@ -115,6 +159,8 @@ async function main() {
       }));
     }
     const lessons = curriculum.filter((c) => c.type === "lesson");
+    const durationMinutes =
+      pathDurations.get(`slug:${slug}`) ?? pathDurations.get(normalizeTitle(meta.title_en)) ?? null;
     const record = {
       slug,
       order,
@@ -127,7 +173,7 @@ async function main() {
       points_zh: t.points_zh || [],
       points_en: t.points_en || [],
       lesson_count: lessons.length || null,
-      duration: null,
+      ...durationFields(durationMinutes),
       duration_note_zh: "源站未公开",
       duration_note_en: "Not published by the source",
       access: "login-required",
@@ -157,6 +203,7 @@ async function main() {
     source_url: PATH_URL,
     source_site: "Skilljar / Anthropic Education",
     fetched_at: fetchedAt,
+    total_duration_minutes: courseRecords.reduce((sum, c) => sum + (c.duration_minutes || 0), 0),
     course_slugs: Object.entries(SLUG_TO_ORDER)
       .sort((a, b) => a[1] - b[1])
       .map(([slug]) => slug),

@@ -16,7 +16,7 @@ For recurring work, team projects, and deliverables that require a high-quality 
 | --- | --- |
 | Position | Course 3 of 10 |
 | Lessons | 4 |
-| Video length | Not published by the source |
+| Estimated time | About 60 min |
 | Access | Lessons require a free Skilljar account and sign-in |
 | Source | [Claude Platform & Model Foundations](https://anthropic-partners.skilljar.com/path/claude-fde/claude-platform-model-foundations) |
 

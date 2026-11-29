@@ -16,7 +16,7 @@ Claude Code 101 is designed for developers who are either new to software engine
 | --- | --- |
 | Position | Course 5 of 10 |
 | Lessons | 13 |
-| Video length | Not published by the source |
+| Estimated time | About 60 min |
 | Access | Lessons require a free Skilljar account and sign-in |
 | Source | [Claude Code 101](https://anthropic-partners.skilljar.com/path/claude-fde/claude-code-101) |
 

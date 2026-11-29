@@ -16,7 +16,7 @@ This course is about the engagement, not just the tool. What makes a Claude Code
 | --- | --- |
 | Position | Course 9 of 10 |
 | Lessons | 7 |
-| Video length | Not published by the source |
+| Estimated time | About 40 min |
 | Access | Lessons require a free Skilljar account and sign-in |
 | Source | [Delivery Methodology](https://anthropic-partners.skilljar.com/path/claude-fde/delivery-methodology) |
 

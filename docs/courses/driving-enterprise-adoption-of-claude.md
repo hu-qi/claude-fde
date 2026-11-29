@@ -16,7 +16,7 @@ order: 10
 | --- | --- |
 | 课程顺序 | 第 10 / 10 门 |
 | 课时数 | 14 |
-| 视频时长 | 源站未公开 |
+| 预计时长 | 约 60 分钟 |
 | 访问方式 | 课时需注册并登录 Skilljar（免费） |
 | 源站页面 | [Driving enterprise adoption of Claude](https://anthropic-partners.skilljar.com/path/claude-fde/driving-enterprise-adoption-of-claude) |
 

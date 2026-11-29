@@ -16,7 +16,7 @@ At Anthropic, we believe that empowering people with AI, and ensuring that AI ma
 | --- | --- |
 | Position | Course 2 of 10 |
 | Lessons | 10 |
-| Video length | Not published by the source |
+| Estimated time | About 45 min |
 | Access | Lessons require a free Skilljar account and sign-in |
 | Source | [AI Fluency for Builders](https://anthropic-partners.skilljar.com/path/claude-fde/ai-fluency-for-builders) |
 

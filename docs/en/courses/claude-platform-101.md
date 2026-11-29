@@ -16,7 +16,7 @@ There's a wide gap between chatting with Claude in a browser tab and building Cl
 | --- | --- |
 | Position | Course 4 of 10 |
 | Lessons | 14 |
-| Video length | Not published by the source |
+| Estimated time | About 90 min |
 | Access | Lessons require a free Skilljar account and sign-in |
 | Source | [Claude Platform 101](https://anthropic-partners.skilljar.com/path/claude-fde/claude-platform-101) |
 

@@ -95,7 +95,7 @@ ${c.summary_zh}
 | --- | --- |
 | 课程顺序 | 第 ${c.order} / ${courses.length} 门 |
 | 课时数 | ${c.lesson_count ?? "源站未公开"} |
-| 视频时长 | ${c.duration ?? "源站未公开"} |
+| 预计时长 | ${c.duration_zh ?? "源站未公开"} |
 | 访问方式 | 课时需注册并登录 Skilljar（免费） |
 | 源站页面 | [${c.title_en}](${c.source_url}) |
 
@@ -132,7 +132,7 @@ ${c.summary_en}
 | --- | --- |
 | Position | Course ${c.order} of ${courses.length} |
 | Lessons | ${c.lesson_count ?? "Not published by the source"} |
-| Video length | ${c.duration ?? "Not published by the source"} |
+| Estimated time | ${c.duration_en ?? "Not published by the source"} |
 | Access | Lessons require a free Skilljar account and sign-in |
 | Source | [${c.title_en}](${c.source_url}) |
 
@@ -254,8 +254,9 @@ Lesson bodies, videos and quizzes require a free Skilljar account and sign-in. T
 function coursesIndex(lang) {
   const rows = courses
     .map((c) => {
-      if (lang === "zh") return `| ${c.order} | [${c.title_zh}](/courses/${c.slug}) | ${c.lesson_count ?? "源站未公开"} |`;
-      return `| ${c.order} | [${c.title_en}](/en/courses/${c.slug}) | ${c.lesson_count ?? "N/A"} |`;
+      if (lang === "zh")
+        return `| ${c.order} | [${c.title_zh}](/courses/${c.slug}) | ${c.lesson_count ?? "源站未公开"} | ${c.duration_zh ?? "源站未公开"} |`;
+      return `| ${c.order} | [${c.title_en}](/en/courses/${c.slug}) | ${c.lesson_count ?? "N/A"} | ${c.duration_en ?? "N/A"} |`;
     })
     .join("\n");
   if (lang === "zh") {
@@ -268,8 +269,8 @@ description: Claude FDE 学习路径的 10 门课程
 
 按学习路径顺序排列，共 ${courses.length} 门课程。
 
-| # | 课程 | 课时数 |
-| --- | --- | --- |
+| # | 课程 | 课时数 | 预计时长 |
+| --- | --- | --- | --- |
 ${rows}
 
 > 完整路径见 [首页](/)；英文版见 [English](/en/courses/)。
@@ -284,8 +285,8 @@ description: The ten courses in the Claude FDE learning path
 
 In learning-path order, ${courses.length} courses in total.
 
-| # | Course | Lessons |
-| --- | --- | --- |
+| # | Course | Lessons | Estimated time |
+| --- | --- | --- | --- |
 ${rows}
 
 > See the [home page](/en/) for the full path; Chinese edition: [中文](/courses/).

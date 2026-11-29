@@ -16,7 +16,7 @@ order: 5
 | --- | --- |
 | 课程顺序 | 第 5 / 10 门 |
 | 课时数 | 13 |
-| 视频时长 | 源站未公开 |
+| 预计时长 | 约 60 分钟 |
 | 访问方式 | 课时需注册并登录 Skilljar（免费） |
 | 源站页面 | [Claude Code 101](https://anthropic-partners.skilljar.com/path/claude-fde/claude-code-101) |
 
