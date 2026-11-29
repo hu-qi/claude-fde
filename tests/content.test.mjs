@@ -45,6 +45,42 @@ test("curriculum lessons all carry Chinese titles", () => {
   }
 });
 
+test("each course JSON records the duration published on the source path page", () => {
+  const expected = {
+    "ai-capabilities-and-limitations": 60,
+    "ai-fluency-for-builders": 45,
+    "claude-platform-model-foundations": 60,
+    "claude-platform-101": 90,
+    "claude-code-101": 60,
+    "claude-code-in-action": 60,
+    "introduction-to-model-context-protocol": 60,
+    "introduction-to-agent-skills": 30,
+    "delivery-methodology": 40,
+    "driving-enterprise-adoption-of-claude": 60
+  };
+  let total = 0;
+  for (const slug of pathData.course_slugs) {
+    const c = readJson(`data/courses/${slug}.json`);
+    assert.equal(c.duration_minutes, expected[slug], `${slug} duration_minutes`);
+    assert.equal(c.duration_zh, `约 ${expected[slug]} 分钟`, `${slug} duration_zh`);
+    assert.equal(c.duration_en, `About ${expected[slug]} min`, `${slug} duration_en`);
+    total += c.duration_minutes;
+  }
+  assert.equal(total, 565, "course durations should add up to 565 minutes");
+  assert.equal(pathData.total_duration_minutes, 565, "path total duration_minutes");
+});
+
+test("course pages show the published duration instead of the missing-source note", () => {
+  for (const slug of pathData.course_slugs) {
+    const c = readJson(`data/courses/${slug}.json`);
+    const zh = read(`docs/courses/${slug}.md`);
+    const en = read(`docs/en/courses/${slug}.md`);
+    assert.ok(zh.includes(`约 ${c.duration_minutes} 分钟`), `${slug} zh page duration`);
+    assert.ok(en.includes(`About ${c.duration_minutes} min`), `${slug} en page duration`);
+    assert.doesNotMatch(zh, /源站未公开/, `${slug} zh page still reports missing duration`);
+  }
+});
+
 test("zh and en course pages exist with required sections", () => {
   for (const slug of pathData.course_slugs) {
     const zh = read(`docs/courses/${slug}.md`);
