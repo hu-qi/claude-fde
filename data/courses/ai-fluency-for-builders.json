@@ -1,0 +1,124 @@
+{
+  "slug": "ai-fluency-for-builders",
+  "order": 2,
+  "title_zh": "面向构建者的 AI 素养",
+  "title_en": "AI Fluency for Builders",
+  "tagline_zh": "帮助构建者提升 AI 素养，在提高影响力与效率的同时，守住从问题到交付的完整责任。",
+  "tagline_en": "This course empowers builders to develop AI fluency — increasing impact and efficiency while staying true to what it means to own the full arc from problem to shipped solution.",
+  "summary_zh": "本课程面向产品、工程与创客等构建者，帮助其以清晰的判断和目的感使用 AI，从而放大所创造的价值。课程基于 4D 框架（委派、描述、辨别、尽责），并结合构建者的真实任务——从界定客户问题到交付产品——展开讲解。课程与 CodePath 合作开发，取材于对工程师和产品构建者的调研，讨论他们在采用 AI 时的真实需求、顾虑与期待。",
+  "summary_en": "At Anthropic, we believe that empowering people with AI, and ensuring that AI makes safe contributions to society, requires engaging with a wide range of human perspectives and experiences. Builders — product people, engineers, and makers — are uniquely positioned to leverage AI to amplify what they create—but only if they can approach it intentionally, with clear judgment and purpose. This course helps builders develop practical AI collaboration skills through the 4D Framework (Delegation, Description, Discernment, and Diligence). In this course, we’ll explore how the framework applies to real builder tasks—from framing a customer problem to shipping a product—and consider what it means to integrate AI responsibly across the full arc of building. This course is built in partnership with CodePath, drawing on research with engineers and product builders about their actual needs, concerns, and aspirations for AI adoption. The work builds on our AI Fluency: Framework & Foundations course, adapted specifically for the builder context where speed of implementation and the human role in judgment create unique considerations for AI collaboration. Recommended prerequisites This course lightly covers the foundational AI Fluency concepts. However, for deeper understanding, participants should complete AI Fluency: Framework & Foundations before beginning this builder-focused curriculum. It is also recommended that learners have access to an AI tool for hands-on practice. Examples in this course will use Claude.ai , but any AI assistant will work.",
+  "points_zh": [
+    "掌握 4D 框架并应用到构建者的日常任务",
+    "把 AI 能力与局限纳入技术选型与方案判断",
+    "提升对代码与用户体验的辨别力",
+    "为自己交付的成果承担最终责任"
+  ],
+  "lesson_count": 10,
+  "duration": null,
+  "duration_note_zh": "源站未公开",
+  "duration_note_en": "Not published by the source",
+  "access": "login-required",
+  "outline_public": true,
+  "curriculum": [
+    {
+      "type": "section",
+      "title_en": "Introduction and AI Fluency framework",
+      "title_zh": "导论与 AI 素养框架",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "Welcome to AI Fluency for builders",
+      "title_zh": "欢迎来到面向构建者的 AI 素养",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "The 4D Framework",
+      "title_zh": "4D 框架",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "section",
+      "title_en": "How AI works",
+      "title_zh": "AI 如何工作",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "AI capabilities & limitations",
+      "title_zh": "AI 能力与局限",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "section",
+      "title_en": "The 4D framework for builders",
+      "title_zh": "面向构建者的 4D 框架",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "Delegation & the builder's toolkit",
+      "title_zh": "委派与构建者工具箱",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Description & building great things",
+      "title_zh": "描述与构建优秀产品",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "section",
+      "title_en": "Discernment for builders",
+      "title_zh": "构建者的辨别力",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "Discernment for code",
+      "title_zh": "代码辨别力",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Discernment for user experience",
+      "title_zh": "用户体验辨别力",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "section",
+      "title_en": "Tying it all together",
+      "title_zh": "融会贯通",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "Stand behind what you build",
+      "title_zh": "为你交付的成果负责",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "section",
+      "title_en": "Wrapping up",
+      "title_zh": "收尾",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "Closure & looking forward",
+      "title_zh": "总结与展望",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Course quiz",
+      "title_zh": "课程测验",
+      "kind": "lesson-quiz"
+    }
+  ],
+  "source_url": "https://anthropic-partners.skilljar.com/path/claude-fde/ai-fluency-for-builders",
+  "path_url": "https://anthropic-partners.skilljar.com/path/claude-fde",
+  "source_site": "Skilljar / Anthropic Education",
+  "fetched_at": "2026-11-29T18:50:55.792Z"
+}

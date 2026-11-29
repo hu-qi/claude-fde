@@ -1,0 +1,148 @@
+{
+  "slug": "claude-platform-101",
+  "order": 4,
+  "title_zh": "Claude 平台入门",
+  "title_en": "Claude Platform 101",
+  "tagline_zh": "从零开始学习在 Claude 平台上构建应用，无论你只调过几次 API，还是只在聊天窗口里用过 Claude。",
+  "tagline_en": "This course teaches developers to build on the Claude Platform from the ground up, whether you've made a few API calls or have only used Claude through a chat window.",
+  "summary_zh": "在浏览器里与 Claude 聊天，和把 Claude 构建进可交付的产品，中间隔着一大段距离：聊天回答完一个问题就结束，而应用会发送结构化请求、赋予模型工具、让它作用于真实系统，并为单个或海量用户持续运行这个循环。本课程从第一性原理讲起：一次 API 请求包含什么、Agent 循环是什么、上下文窗口如何限制 Claude 能看到的信息。你将发出第一个请求并读懂响应，为任务选择合适的模型（Opus、Sonnet 或 Haiku），亲手搭建 Agent 循环，并把 Agent 扩展到内置工具、Skills、MCP 服务器与托管 Agent。",
+  "summary_en": "There's a wide gap between chatting with Claude in a browser tab and building Claude into something you ship. A chat answers a question and the thread ends there. An application sends Claude structured requests, hands it tools, lets it act on real systems, and runs that loop for one user or a million. The Claude Platform exists to close that gap, and it's a different skill from prompting. Getting value out of it means understanding what's in a request, how an agent decides what to do, and where the costs and limits live. This course teaches developers to build on the Claude Platform from the ground up, whether you've made a few API calls or have only used Claude through a chat window. We start from first principles: what an API request contains, what an agent loop is, how the context window bounds what Claude can see, and how tools and permissions decide what it can do. The techniques later in the course then land as understanding instead of a list of calls to copy. You'll send your first request and read the response, then choose the right model for a job (Opus, Sonnet, or Haiku) and weigh the cost-and-latency trade-off on your own examples instead of guessing. From there you'll build the agent loop by hand to see how Claude acts, observes, and decides, then collapse that hand-written loop with the SDK's Tool Runner once you understand what it does for you. You'll give Claude reach through tool use, let it reason through hard problems with extended thinking, and keep spend predictable with workspaces, limits, and the Console Workbench. The middle of the course extends an agent beyond your own code: Anthropic's built-in tools (web search, code execution, web fetch) that run on Anthropic's infrastructure, Skills that package a procedure once and reuse it across calls, MCP servers that connect Claude to third-party tools without writing a schema, and the context-management patterns that keep a long-running agent inside the window and affordable past turn ten. The final section hands work off. You'll learn when to run your own loop and when to let Anthropic run a sandboxed, managed agent for you, then build one end to end, consuming the event stream as Anthropic runs the loop and reports back. A standalone lesson shows you how to build with the API using Claude Code itself, which is also why the rest of the course matters: you need to know what good code looks like to review what an agent writes for you. Every lesson ends with a runnable demo, so you finish each one with working code. Recommended prerequisites Comfort reading and writing code in at least one language, plus basic command-line familiarity. The demos use the TypeScript SDK ( @anthropic-ai/sdk ) with Node and npm. You don't need to be a TypeScript expert, but you should be able to follow along and run a script. (The platform also offers a Python SDK; the course examples are in TypeScript.) You'll need an Anthropic Console account and an API key from platform.claude.com, plus a small amount of prepaid credit to run the examples. You don't need prior experience building with LLMs. Who this is for Developers who've used Claude in a chat window and want to build it into their own applications, whether you're adding AI features to an existing product or prototyping an agent from scratch. If you've sent a handful of API calls but stalled at \"how do I make this act on its own\" or \"how do I connect it to my real systems,\" this course is the bridge from a single request to a production agent. You don't need prior agent experience; each lesson builds on the one before it.",
+  "points_zh": [
+    "发出第一次 API 调用并读懂结构化响应",
+    "依据成本与延迟权衡选择 Opus、Sonnet、Haiku",
+    "亲手实现 Agent 循环，理解工具调用与思考机制",
+    "用内置工具、Skills、MCP 与托管 Agent 扩展能力"
+  ],
+  "lesson_count": 14,
+  "duration": null,
+  "duration_note_zh": "源站未公开",
+  "duration_note_en": "Not published by the source",
+  "access": "login-required",
+  "outline_public": true,
+  "curriculum": [
+    {
+      "type": "section",
+      "title_en": "What is the Claude Platform?",
+      "title_zh": "Claude 平台是什么",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "What is the Claude Platform?",
+      "title_zh": "Claude 平台是什么",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Your first API call",
+      "title_zh": "你的第一次 API 调用",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Choosing the right model",
+      "title_zh": "选择合适的模型",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "section",
+      "title_en": "Teaching your Agent",
+      "title_zh": "教会你的 Agent",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "The agent loop explained",
+      "title_zh": "Agent 循环详解",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "What is tool use?",
+      "title_zh": "什么是工具调用（tool use）",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "What is thinking?",
+      "title_zh": "什么是思考（thinking）",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "section",
+      "title_en": "Extending your Agent",
+      "title_zh": "扩展你的 Agent",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "Built-in tools",
+      "title_zh": "内置工具",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Skills",
+      "title_zh": "Skills",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "MCP",
+      "title_zh": "MCP",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Context management",
+      "title_zh": "上下文管理",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "section",
+      "title_en": "Managed Agents",
+      "title_zh": "托管 Agent",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "What are managed agents?",
+      "title_zh": "什么是托管 Agent",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Building your first managed agent",
+      "title_zh": "构建你的第一个托管 Agent",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "section",
+      "title_en": "Building with Claude Code",
+      "title_zh": "用 Claude Code 构建",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "Building with Claude Code",
+      "title_zh": "用 Claude Code 构建",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "section",
+      "title_en": "Quiz",
+      "title_zh": "测验",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "Claude Platform 101 Quiz",
+      "title_zh": "Claude 平台入门测验",
+      "kind": "lesson-quiz"
+    }
+  ],
+  "source_url": "https://anthropic-partners.skilljar.com/path/claude-fde/claude-platform-101",
+  "path_url": "https://anthropic-partners.skilljar.com/path/claude-fde",
+  "source_site": "Skilljar / Anthropic Education",
+  "fetched_at": "2026-11-29T18:50:55.792Z"
+}

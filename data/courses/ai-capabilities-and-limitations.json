@@ -1,0 +1,148 @@
+{
+  "slug": "ai-capabilities-and-limitations",
+  "order": 1,
+  "title_zh": "AI 能力与局限",
+  "title_en": "AI Capabilities and Limitations",
+  "tagline_zh": "一门讲清 AI 如何工作的入门课程。",
+  "tagline_en": "An introductory course about how AI works",
+  "summary_zh": "本课程帮助学习者建立现代生成式 AI 系统行为方式的思维模型，理解它为什么会有这些表现。它是 4D 框架课程的配套内容：4D 框架讲人的能力（委派、描述、辨别、尽责），本课程讲这些能力所应对的机器特性。学完后，面对意外的 AI 输出，你能判断它属于哪一类“意外”、任务落在能力—局限连续体的哪个位置，并给出有针对性的修正。",
+  "summary_en": "This course gives learners a working mental model of how modern generative AI systems behave and why. It's the companion to the 4D Framework: where that course teaches the human competencies (Delegation, Description, Discernment, Diligence), this one teaches the machine properties those competencies are responding to. By the end, learners can look at an unexpected AI output and recognize which kind of unexpected it is, locate roughly where on a capability-to-limitation continuum their task landed, and respond with a targeted fix.",
+  "points_zh": [
+    "理解“下一个 Token 预测”如何塑造模型行为",
+    "认识知识、工作记忆与可控性三大机器特性",
+    "用能力—局限连续体定位任务风险",
+    "针对不同类型的意外输出采取对应修正策略"
+  ],
+  "lesson_count": 14,
+  "duration": null,
+  "duration_note_zh": "源站未公开",
+  "duration_note_en": "Not published by the source",
+  "access": "login-required",
+  "outline_public": true,
+  "curriculum": [
+    {
+      "type": "section",
+      "title_en": "Getting started",
+      "title_zh": "入门",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "Intro to AI Capabilities and Limitations",
+      "title_zh": "课程导读：AI 能力与局限",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "What We Mean by AI",
+      "title_zh": "我们所说的 AI 指什么",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "How AI Gets Its Character",
+      "title_zh": "AI 的“性格”从何而来",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "section",
+      "title_en": "Next Token Prediction",
+      "title_zh": "下一个 Token 预测",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "Next Token Prediction",
+      "title_zh": "下一个 Token 预测",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Try it out",
+      "title_zh": "动手试一试",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "section",
+      "title_en": "Knowledge",
+      "title_zh": "知识",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "Knowledge",
+      "title_zh": "知识",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Try it out",
+      "title_zh": "动手试一试",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "section",
+      "title_en": "Working Memory",
+      "title_zh": "工作记忆",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "Working Memory",
+      "title_zh": "工作记忆",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Try it out",
+      "title_zh": "动手试一试",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "section",
+      "title_en": "Steerability",
+      "title_zh": "可控性",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "Steerability",
+      "title_zh": "可控性",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Try it out",
+      "title_zh": "动手试一试",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "section",
+      "title_en": "Putting it all together and next steps",
+      "title_zh": "融会贯通与下一步",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "When Properties Collide",
+      "title_zh": "当特性相互碰撞",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Next Steps",
+      "title_zh": "下一步",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Course Quiz",
+      "title_zh": "课程测验",
+      "kind": "lesson-quiz"
+    }
+  ],
+  "source_url": "https://anthropic-partners.skilljar.com/path/claude-fde/ai-capabilities-and-limitations",
+  "path_url": "https://anthropic-partners.skilljar.com/path/claude-fde",
+  "source_site": "Skilljar / Anthropic Education",
+  "fetched_at": "2026-11-29T18:50:55.792Z"
+}

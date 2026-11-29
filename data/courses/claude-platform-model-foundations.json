@@ -1,0 +1,52 @@
+{
+  "slug": "claude-platform-model-foundations",
+  "order": 3,
+  "title_zh": "Claude 平台与模型基础",
+  "title_en": "Claude Platform & Model Foundations",
+  "tagline_zh": "在写下第一个提示之前，先掌握决定每次 Claude 会话质量上限的四个决策：入口、能力特性、模型与上下文。",
+  "tagline_en": "Master the four decisions that set the quality ceiling for every Claude session before you write a single prompt: entry point, capability features, model, and context.",
+  "summary_zh": "对于重复性工作、团队项目和需要高质量评审的交付物，写提示之前的特性决策决定了会话输出的质量上限。本模块建立前四个决策的框架：选择哪个入口、启用哪些能力特性、选用哪个模型，以及如何在一个会话中管理上下文。源站未公开本模块的课时大纲，以下为公开的学习目标。",
+  "summary_en": "For recurring work, team projects, and deliverables that require a high-quality review, the feature decisions made before writing a prompt determine the quality ceiling for session outputs. This module builds the framework for the first four decisions that need to be made: which entry point to use, which capability features to activate, which model to select, and how to manage context across a session. These decisions determine whether session builds upon prior work or requires constant re-setup.",
+  "points_zh": [
+    "为给定的专业任务选择合适的 Claude 入口与功能集",
+    "区分 Haiku、Sonnet 与 Opus 的能力特征与任务适配",
+    "依据质量、速度与吞吐量权衡选择模型",
+    "管理上下文限制，并用记忆功能保持跨会话连续性"
+  ],
+  "lesson_count": 4,
+  "duration": null,
+  "duration_note_zh": "源站未公开",
+  "duration_note_en": "Not published by the source",
+  "access": "login-required",
+  "outline_public": true,
+  "curriculum": [
+    {
+      "type": "lesson",
+      "title_en": "Select the appropriate Claude entry point and feature set for a given professional task",
+      "title_zh": "为给定的专业任务选择合适的 Claude 入口与功能集",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Differentiate Haiku, Sonnet, and Opus models by their capability characteristics and task fit",
+      "title_zh": "区分 Haiku、Sonnet 与 Opus 的能力特征与任务适配",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Match model selection to task requirements, including quality, speed, and volume trade-offs",
+      "title_zh": "依据质量、速度与吞吐量权衡选择模型",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Manage context limitations and use memory features to maintain continuity across sessions",
+      "title_zh": "管理上下文限制，并用记忆功能保持跨会话连续性",
+      "kind": "lesson-modular"
+    }
+  ],
+  "source_url": "https://anthropic-partners.skilljar.com/path/claude-fde/claude-platform-model-foundations",
+  "path_url": "https://anthropic-partners.skilljar.com/path/claude-fde",
+  "source_site": "Skilljar / Anthropic Education",
+  "fetched_at": "2026-11-29T18:50:55.792Z"
+}

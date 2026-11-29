@@ -1,0 +1,118 @@
+{
+  "slug": "claude-code-in-action",
+  "order": 6,
+  "title_zh": "Claude Code 实战",
+  "title_en": "Claude Code in Action",
+  "tagline_zh": "运行长时间、无需盯守且值得信赖的 Claude Code 会话：引导、配置、自动化并验证结果。",
+  "tagline_en": "Run long, hands-off Claude Code sessions you can trust: steer, configure, automate, and verify",
+  "summary_zh": "本课程教你让 Claude 超越“快速小任务”，并信任它交付的结果。你将学会界定并引导长会话、写出 Claude 真正会遵循的指令、强制不可跳过的规则、把工作交给无人值守与定时运行，以及在无人盯守时验证它到底做了什么。学完后，你可以把数小时的工作交给 Claude，离开后再检查它做了什么、是否可靠。",
+  "summary_en": "Claude Code in Action teaches you to run Claude past the quick task and trust the result. You will scope and steer long sessions, write instructions Claude actually follows, enforce the rules that cannot be skipped, hand off work to hands-off and scheduled runs, and verify what came back when no one was watching. By the end you can point Claude at hours of work, walk away, and check what it did with confidence.",
+  "points_zh": [
+    "用计划模式与压缩策略引导长时间会话",
+    "写出 Claude 会持续遵循的 CLAUDE.md 与验证型 Skills",
+    "用权限模式与 Hooks 强制执行不可跳过的规则",
+    "通过定时任务、GitHub Actions 与插件实现自动化并验证结果"
+  ],
+  "lesson_count": 10,
+  "duration": null,
+  "duration_note_zh": "源站未公开",
+  "duration_note_en": "Not published by the source",
+  "access": "login-required",
+  "outline_public": true,
+  "curriculum": [
+    {
+      "type": "section",
+      "title_en": "Steer the Work",
+      "title_zh": "掌控工作",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "Steering Long Sessions",
+      "title_zh": "引导长会话",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "section",
+      "title_en": "Configure Claude",
+      "title_zh": "配置 Claude",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "A CLAUDE.md That Follows",
+      "title_zh": "让 CLAUDE.md 真正被遵循",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Verification Skills",
+      "title_zh": "验证型 Skills",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Permission Modes",
+      "title_zh": "权限模式",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Hooks",
+      "title_zh": "Hooks",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "section",
+      "title_en": "Automate Repeat Work",
+      "title_zh": "自动化重复工作",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "Scheduled tasks and headless",
+      "title_zh": "定时任务与无头（headless）运行",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "GitHub Actions and Code Review",
+      "title_zh": "GitHub Actions 与代码审查",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "section",
+      "title_en": "Verify and Share",
+      "title_zh": "验证与分享",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "Trust It: Verifying Unsupervised Runs",
+      "title_zh": "信任它：验证无人值守运行",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Plugins",
+      "title_zh": "Plugins（插件）",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "section",
+      "title_en": "Quiz",
+      "title_zh": "测验",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "Course Quiz",
+      "title_zh": "课程测验",
+      "kind": "lesson-modular"
+    }
+  ],
+  "source_url": "https://anthropic-partners.skilljar.com/path/claude-fde/claude-code-in-action",
+  "path_url": "https://anthropic-partners.skilljar.com/path/claude-fde",
+  "source_site": "Skilljar / Anthropic Education",
+  "fetched_at": "2026-11-29T18:50:55.792Z"
+}

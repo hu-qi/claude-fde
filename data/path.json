@@ -1,0 +1,23 @@
+{
+  "slug": "claude-fde",
+  "title_zh": "Claude Forward Deployed Engineer 学习路径",
+  "title_en": "Claude Forward Deployed Engineer",
+  "summary_zh": "Claude Forward Deployed Engineer（FDE）是 Anthropic 面向交付工程师的学习路径，共 10 门课程，覆盖 AI 基础、AI 素养、Claude 平台与模型、Claude Code、MCP、Agent Skills、交付方法论与企业采用。",
+  "summary_en": "The Claude Forward Deployed Engineer path collects 10 courses covering AI fundamentals, AI fluency, the Claude Platform, Claude Code, MCP, Agent Skills, delivery methodology and enterprise adoption.",
+  "source_url": "https://anthropic-partners.skilljar.com/path/claude-fde",
+  "source_site": "Skilljar / Anthropic Education",
+  "fetched_at": "2026-11-29T18:50:55.792Z",
+  "course_slugs": [
+    "ai-capabilities-and-limitations",
+    "ai-fluency-for-builders",
+    "claude-platform-model-foundations",
+    "claude-platform-101",
+    "claude-code-101",
+    "claude-code-in-action",
+    "introduction-to-model-context-protocol",
+    "introduction-to-agent-skills",
+    "delivery-methodology",
+    "driving-enterprise-adoption-of-claude"
+  ],
+  "path_title_en": "Claude Forward Deployed Engineer"
+}
