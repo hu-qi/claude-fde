@@ -57,7 +57,7 @@ pnpm content    # 由 data 重新生成 docs 页面
 
 ## 部署
 
-将 `specs/issue-2/deploy-pages.yml.txt` 复制为 `.github/workflows/deploy-pages.yml` 后，推送到 `main` 触发部署：`pnpm install` → `pnpm build` → 链接检查 → 上传 artifact → `deploy-pages`。
+将 `specs/issue-2/deploy-pages.yml.txt` 复制为 `.github/workflows/deploy-pages.yml` 后，推送到 `main` 触发部署：`pnpm install` → `pnpm test` → `pnpm build` → 链接检查 → 上传 artifact → `deploy-pages`。
 
 需要在仓库 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**。
 
