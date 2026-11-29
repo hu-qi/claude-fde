@@ -3,6 +3,8 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+// base 单一来源：与 docs/.vitepress/config.mts、scripts/check-links.mjs 共用 site.config.mjs。
+import { SITE_BASE } from "../site.config.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, "..");
@@ -16,9 +18,15 @@ for (const slug of pathData.course_slugs) {
 
 const ROLE_ZH = "Claude Forward Deployed Engineer";
 const ROLE_EN = "Claude Forward Deployed Engineer";
-// 与 docs/.vitepress/config.mts 的 base 保持一致；VitePress 不改写 raw HTML 内的绝对链接，
-// 因此首页 CTA 等原生 <a href> 必须显式带 base 前缀，否则 Pages 部署后会 404。
-const SITE_BASE = "/claude-fde/";
+// VitePress 不改写 raw HTML 内的绝对链接，因此首页 CTA 等原生 <a href> 必须显式带 base
+// 前缀，否则 Pages 部署后会 404；base 值来自 site.config.mjs。
+const totalMinutes = pathData.total_duration_minutes || 0;
+const totalDurationZh = totalMinutes
+  ? `源站公开的各课程预计时长合计约 ${totalMinutes} 分钟。`
+  : "";
+const totalDurationEn = totalMinutes
+  ? `The published course durations add up to about ${totalMinutes} minutes.`
+  : "";
 
 function escapeYaml(s = "") {
   return s.replace(/"/g, '\\"');
@@ -58,6 +66,22 @@ function outlineMd(lang, curriculum) {
   return lines.join("\n").trim();
 }
 
+function outlineSection(lang, c) {
+  const heading = lang === "zh" ? "## 课程大纲" : "## Curriculum";
+  if (c.outline_public === false) {
+    // 源站未公开课时大纲：不把学习目标当作课时清单重复列出（「学习要点」一节已呈现）。
+    const note =
+      lang === "zh"
+        ? "源站未公开本模块的课时大纲，因此不列出课时清单；公开学习目标见上文「学习要点」。"
+        : 'The source does not publish a curriculum outline for this module, so no lesson list is shown; the public learning objectives are listed under "What you will learn" above.';
+    return `${heading}\n\n${note}`;
+  }
+  const outline = outlineMd(lang, c.curriculum);
+  const fallback =
+    lang === "zh" ? "源站未公开课时大纲。" : "The source does not publish a curriculum outline.";
+  return `${heading}\n\n${outline || fallback}`;
+}
+
 function lessonPlaceholder(lang, c) {
   if (lang === "zh") {
     return `## 课时正文
@@ -75,7 +99,7 @@ Lesson bodies, videos and quizzes are available only after registering (free) an
 
 function coursePage(lang, c) {
   if (lang === "zh") {
-    const outline = outlineMd("zh", c.curriculum);
+    const outline = outlineSection("zh", c);
     const points = (c.points_zh || []).map((p) => `- ${p}`).join("\n");
     return `---
 title: "${escapeYaml(c.title_zh)}"
@@ -103,16 +127,14 @@ ${c.summary_zh}
 
 ${points || "- 详见源站课程页。"}
 
-## 课程大纲
-
-${outline || "源站未公开课时大纲。"}
+${outline}
 
 ${lessonPlaceholder("zh", c)}
 
 ${sourceFooter("zh", c)}
 `;
   }
-  const outline = outlineMd("en", c.curriculum);
+  const outline = outlineSection("en", c);
   const points = (c.points_en || []).map((p) => `- ${p}`).join("\n");
   return `---
 title: "${escapeYaml(c.title_en)}"
@@ -140,9 +162,7 @@ ${c.summary_en}
 
 ${points || "- See the source course page for details."}
 
-## Curriculum
-
-${outline || "The source does not publish a curriculum outline."}
+${outline}
 
 ${lessonPlaceholder("en", c)}
 
@@ -180,6 +200,8 @@ titleTemplate: Claude Forward Deployed Engineer 学习路径
 ## 学习路径概览
 
 ${pathData.summary_zh}
+
+${totalDurationZh}
 
 > 源站：[${ROLE_ZH}](${pathData.source_url}) · 内容版权归 Anthropic / Skilljar 所有，本站为非官方中文学习索引。
 
@@ -228,6 +250,8 @@ A structured guide to Anthropic's **Claude Forward Deployed Engineer** learning 
 
 ${pathData.summary_en}
 
+${totalDurationEn}
+
 > Source: [${ROLE_EN}](${pathData.source_url}) · Content copyright Anthropic / Skilljar. This is an unofficial study index.
 
 ## Courses
@@ -269,6 +293,8 @@ description: Claude FDE 学习路径的 10 门课程
 
 按学习路径顺序排列，共 ${courses.length} 门课程。
 
+${totalDurationZh}
+
 | # | 课程 | 课时数 | 预计时长 |
 | --- | --- | --- | --- |
 ${rows}
@@ -284,6 +310,8 @@ description: The ten courses in the Claude FDE learning path
 # All courses
 
 In learning-path order, ${courses.length} courses in total.
+
+${totalDurationEn}
 
 | # | Course | Lessons | Estimated time |
 | --- | --- | --- | --- |
@@ -407,7 +435,10 @@ await write(path.join(docs, "en", "notice.md"), noticePage("en"));
 for (const c of courses) {
   await write(path.join(docs, "courses", `${c.slug}.md`), coursePage("zh", c));
   await write(path.join(docs, "en", "courses", `${c.slug}.md`), coursePage("en", c));
-  const lessonOutline = outlineMd("zh", c.curriculum);
+  const lessonOutline =
+    c.outline_public === false
+      ? "源站未公开本模块的课时大纲；公开学习目标见课程页「学习要点」。"
+      : outlineMd("zh", c.curriculum);
   const lessonFile = `# ${c.title_zh} · 课时大纲
 
 > 源站：${c.source_url}

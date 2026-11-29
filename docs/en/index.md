@@ -20,6 +20,8 @@ A structured guide to Anthropic's **Claude Forward Deployed Engineer** learning 
 
 The Claude Forward Deployed Engineer path collects 10 courses covering AI fundamentals, AI fluency, the Claude Platform, Claude Code, MCP, Agent Skills, delivery methodology and enterprise adoption.
 
+The published course durations add up to about 565 minutes.
+
 > Source: [Claude Forward Deployed Engineer](https://anthropic-partners.skilljar.com/path/claude-fde) · Content copyright Anthropic / Skilljar. This is an unofficial study index.
 
 ## Courses

@@ -7,11 +7,13 @@ description: Claude FDE 学习路径的 10 门课程
 
 按学习路径顺序排列，共 10 门课程。
 
+源站公开的各课程预计时长合计约 565 分钟。
+
 | # | 课程 | 课时数 | 预计时长 |
 | --- | --- | --- | --- |
 | 1 | [AI 能力与局限](/courses/ai-capabilities-and-limitations) | 14 | 约 60 分钟 |
 | 2 | [面向构建者的 AI 素养](/courses/ai-fluency-for-builders) | 10 | 约 45 分钟 |
-| 3 | [Claude 平台与模型基础](/courses/claude-platform-model-foundations) | 4 | 约 60 分钟 |
+| 3 | [Claude 平台与模型基础](/courses/claude-platform-model-foundations) | 源站未公开 | 约 60 分钟 |
 | 4 | [Claude 平台入门](/courses/claude-platform-101) | 14 | 约 90 分钟 |
 | 5 | [Claude Code 入门](/courses/claude-code-101) | 13 | 约 60 分钟 |
 | 6 | [Claude Code 实战](/courses/claude-code-in-action) | 10 | 约 60 分钟 |

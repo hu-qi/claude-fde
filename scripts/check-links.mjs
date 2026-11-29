@@ -4,11 +4,13 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+// base 单一来源：与 docs/.vitepress/config.mts、scripts/build-content.mjs 共用 site.config.mjs。
+import { SITE_BASE } from "../site.config.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, "..");
 const dist = path.join(root, "docs", ".vitepress", "dist");
-const base = "/claude-fde/";
+const base = SITE_BASE;
 const offline = process.argv.includes("--offline");
 
 async function* walk(dir) {
@@ -48,14 +50,15 @@ async function main() {
   const missingBase = new Set();
   for (const file of htmlFiles) {
     const html = await fs.readFile(file, "utf8");
-    const hrefs = [...html.matchAll(/href="([^"]+)"/g)].map((m) => m[1]);
-    for (const href of hrefs) {
-      if (!isInternalAbsolute(href)) continue;
-      const target = resolveTarget(href);
+    // 同时校验 href 与 src（图片/脚本等资源同样可能因缺 base 前缀而 404）。
+    const refs = [...html.matchAll(/(?:href|src)="([^"]+)"/g)].map((m) => m[1]);
+    for (const ref of refs) {
+      if (!isInternalAbsolute(ref)) continue;
+      const target = resolveTarget(ref);
       if (!target) {
-        if (!missingBase.has(href)) {
-          missingBase.add(href);
-          missing.push(`${path.relative(dist, file)} -> ${href} (missing base prefix "${base}")`);
+        if (!missingBase.has(ref)) {
+          missingBase.add(ref);
+          missing.push(`${path.relative(dist, file)} -> ${ref} (missing base prefix "${base}")`);
         }
         continue;
       }
@@ -64,7 +67,7 @@ async function main() {
       try {
         await fs.access(target);
       } catch {
-        missing.push(`${path.relative(dist, file)} -> ${href}`);
+        missing.push(`${path.relative(dist, file)} -> ${ref}`);
       }
     }
   }

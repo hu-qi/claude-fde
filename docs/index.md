@@ -20,6 +20,8 @@ titleTemplate: Claude Forward Deployed Engineer 学习路径
 
 Claude Forward Deployed Engineer（FDE）是 Anthropic 面向交付工程师的学习路径，共 10 门课程，覆盖 AI 基础、AI 素养、Claude 平台与模型、Claude Code、MCP、Agent Skills、交付方法论与企业采用。
 
+源站公开的各课程预计时长合计约 565 分钟。
+
 > 源站：[Claude Forward Deployed Engineer](https://anthropic-partners.skilljar.com/path/claude-fde) · 内容版权归 Anthropic / Skilljar 所有，本站为非官方中文学习索引。
 
 ## 课程顺序

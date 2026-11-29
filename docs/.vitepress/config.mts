@@ -2,6 +2,8 @@ import { defineConfig } from "vitepress";
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
+// base 单一来源：与 scripts/build-content.mjs、scripts/check-links.mjs 共用 site.config.mjs。
+import { SITE_BASE } from "../../site.config.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const dataDir = resolve(here, "../../data");
@@ -65,7 +67,7 @@ export default defineConfig({
   titleTemplate: ":title · Claude FDE 中文教程",
   description:
     "Claude Forward Deployed Engineer 学习路径中文教程：10 门课程的结构化导读、课时大纲与原文链接。",
-  base: "/claude-fde/",
+  base: SITE_BASE,
   head: [
     ["meta", { name: "theme-color", content: "#c15f3c" }],
     ["meta", { property: "og:type", content: "website" }],

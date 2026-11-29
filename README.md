@@ -9,14 +9,14 @@
 ## 技术栈
 
 - [VitePress](https://vitepress.dev/) 1.x（Node 20 + pnpm）
-- `base: '/claude-fde/'`，中文位于站点根路径，英文位于 `/en/`
+- `base: '/claude-fde/'`（唯一来源 `site.config.mjs`），中文位于站点根路径，英文位于 `/en/`
 - GitHub Actions 构建并发布到 GitHub Pages
 
 ## 目录结构
 
 ```text
 docs/                          # VitePress 站点源文件
-  .vitepress/config.mts        # base / locales / 导航 / 侧边栏 / 本地搜索
+  .vitepress/config.mts        # locales / 导航 / 侧边栏 / 本地搜索（base 引用 site.config.mjs）
   .vitepress/theme/            # 自定义主题与样式
   index.md                     # zh-CN 首页（学习路径总览）
   courses/<slug>.md            # 10 门中文课程页（由脚本生成）
@@ -30,6 +30,7 @@ scripts/
   fetch-source.mjs             # 抓取源站公开页并归一化
   build-content.mjs            # 由 data 生成 zh/en Markdown 页面
   check-links.mjs              # 站内死链 + source_url 可达性检查
+site.config.mjs                # 站点 base 单一来源（脚本与配置共同引用）
 specs/issue-2/                 # 本 Issue 的需求、方案与任务拆解
 specs/issue-2/deploy-pages.yml.txt  # Pages 工作流模板（待 workflow scope 就绪后复制到 .github/workflows/）
 NOTICE.md                      # 来源与版权声明
