@@ -83,3 +83,28 @@ test("lesson markdown snapshots are generated for every course", () => {
     assert.ok(md.includes(`data/courses/${slug}`) || md.includes("/path/claude-fde/"));
   }
 });
+
+test("english course pages show English learning points", () => {
+  for (const slug of pathData.course_slugs) {
+    const c = readJson(`data/courses/${slug}.json`);
+    assert.ok(Array.isArray(c.points_en) && c.points_en.length >= 3, `${slug} needs English learning points`);
+    const en = read(`docs/en/courses/${slug}.md`);
+    const section = en.match(/## What you will learn\n\n([\s\S]*?)\n\n## /);
+    assert.ok(section, `${slug} en learning points section`);
+    assert.doesNotMatch(section[1], /[\u4e00-\u9fff]/, `${slug} en learning points must not contain Chinese`);
+    for (const point of c.points_en) {
+      assert.ok(section[1].includes(point), `${slug} en page missing point: ${point}`);
+    }
+  }
+});
+
+test("home raw HTML links carry the site base prefix", () => {
+  for (const p of ["docs/index.md", "docs/en/index.md"]) {
+    const md = read(p);
+    const rawHrefs = [...md.matchAll(/<a [^>]*href="([^"]+)"/g)].map((m) => m[1]);
+    assert.ok(rawHrefs.length > 0, `${p} has raw HTML CTA links`);
+    for (const href of rawHrefs) {
+      assert.ok(href.startsWith("/claude-fde/"), `${p} raw href missing site base: ${href}`);
+    }
+  }
+});
