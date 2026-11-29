@@ -145,19 +145,18 @@ async function main() {
     const url = `${PATH_URL}/${slug}`;
     const html = await getHtml(url);
     const meta = extractMeta(html);
-    let curriculum = extractCurriculum(html);
+    const curriculum = extractCurriculum(html);
+    // outline_public 必须在任何回填之前确定：源站未公开课时大纲时，回填学习目标不算「已公开」，
+    // 否则 lesson_count 会把学习目标条数误报成课时数、页面出现「未公开大纲」与「课时数 N」自相矛盾。
+    const outlinePublic = curriculum.length > 0;
     const t = translations[slug] || {};
     for (const item of curriculum) {
       item.title_zh = (t.lessons_zh && t.lessons_zh[item.title_en]) || null;
     }
-    if (curriculum.length === 0 && fallbackOutline[slug]) {
-      curriculum = fallbackOutline[slug].map((item) => ({
-        type: "lesson",
-        title_en: item.en,
-        title_zh: item.zh,
-        kind: "lesson-modular"
-      }));
-    }
+    // 源站未公开课时大纲的课程：公开学习目标单独归档，不顶替 curriculum（curriculum 保持为空）。
+    const learningObjectives = outlinePublic
+      ? []
+      : (fallbackOutline[slug] || []).map((item) => ({ title_en: item.en, title_zh: item.zh }));
     const lessons = curriculum.filter((c) => c.type === "lesson");
     const durationMinutes =
       pathDurations.get(`slug:${slug}`) ?? pathDurations.get(normalizeTitle(meta.title_en)) ?? null;
@@ -172,13 +171,12 @@ async function main() {
       summary_en: meta.about_en,
       points_zh: t.points_zh || [],
       points_en: t.points_en || [],
-      lesson_count: lessons.length || null,
+      lesson_count: outlinePublic ? lessons.length || null : null,
       ...durationFields(durationMinutes),
-      duration_note_zh: "源站未公开",
-      duration_note_en: "Not published by the source",
       access: "login-required",
-      outline_public: curriculum.length > 0,
+      outline_public: outlinePublic,
       curriculum,
+      ...(learningObjectives.length ? { learning_objectives: learningObjectives } : {}),
       source_url: url,
       path_url: PATH_URL,
       source_site: "Skilljar / Anthropic Education",

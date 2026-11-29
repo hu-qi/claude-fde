@@ -15,7 +15,7 @@ order: 3
 | 项目 | 信息 |
 | --- | --- |
 | 课程顺序 | 第 3 / 10 门 |
-| 课时数 | 4 |
+| 课时数 | 源站未公开 |
 | 预计时长 | 约 60 分钟 |
 | 访问方式 | 课时需注册并登录 Skilljar（免费） |
 | 源站页面 | [Claude Platform & Model Foundations](https://anthropic-partners.skilljar.com/path/claude-fde/claude-platform-model-foundations) |
@@ -29,10 +29,7 @@ order: 3
 
 ## 课程大纲
 
-- 为给定的专业任务选择合适的 Claude 入口与功能集
-- 区分 Haiku、Sonnet 与 Opus 的能力特征与任务适配
-- 依据质量、速度与吞吐量权衡选择模型
-- 管理上下文限制，并用记忆功能保持跨会话连续性
+源站未公开本模块的课时大纲，因此不列出课时清单；公开学习目标见上文「学习要点」。
 
 ## 课时正文
 

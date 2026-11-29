@@ -19,37 +19,30 @@
     "Choose a model by weighing quality, speed, and throughput",
     "Manage context limits and use memory features for cross-session continuity"
   ],
-  "lesson_count": 4,
+  "lesson_count": null,
   "duration_minutes": 60,
   "duration_zh": "约 60 分钟",
   "duration_en": "About 60 min",
   "duration": "60 min",
   "access": "login-required",
-  "outline_public": true,
-  "curriculum": [
+  "outline_public": false,
+  "curriculum": [],
+  "learning_objectives": [
     {
-      "type": "lesson",
       "title_en": "Select the appropriate Claude entry point and feature set for a given professional task",
-      "title_zh": "为给定的专业任务选择合适的 Claude 入口与功能集",
-      "kind": "lesson-modular"
+      "title_zh": "为给定的专业任务选择合适的 Claude 入口与功能集"
     },
     {
-      "type": "lesson",
       "title_en": "Differentiate Haiku, Sonnet, and Opus models by their capability characteristics and task fit",
-      "title_zh": "区分 Haiku、Sonnet 与 Opus 的能力特征与任务适配",
-      "kind": "lesson-modular"
+      "title_zh": "区分 Haiku、Sonnet 与 Opus 的能力特征与任务适配"
     },
     {
-      "type": "lesson",
       "title_en": "Match model selection to task requirements, including quality, speed, and volume trade-offs",
-      "title_zh": "依据质量、速度与吞吐量权衡选择模型",
-      "kind": "lesson-modular"
+      "title_zh": "依据质量、速度与吞吐量权衡选择模型"
     },
     {
-      "type": "lesson",
       "title_en": "Manage context limitations and use memory features to maintain continuity across sessions",
-      "title_zh": "管理上下文限制，并用记忆功能保持跨会话连续性",
-      "kind": "lesson-modular"
+      "title_zh": "管理上下文限制，并用记忆功能保持跨会话连续性"
     }
   ],
   "source_url": "https://anthropic-partners.skilljar.com/path/claude-fde/claude-platform-model-foundations",

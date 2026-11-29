@@ -29,7 +29,17 @@ test("each course JSON has required fields with source traceability", () => {
     assert.ok(c.summary_zh.length > 40, `${slug} zh summary too short`);
     assert.ok(c.summary_en.length > 40, `${slug} en summary too short`);
     assert.ok(Array.isArray(c.points_zh) && c.points_zh.length >= 3, `${slug} needs learning points`);
-    assert.ok(Array.isArray(c.curriculum) && c.curriculum.length > 0, `${slug} needs curriculum`);
+    assert.ok(Array.isArray(c.curriculum), `${slug} needs curriculum array`);
+    assert.equal(typeof c.outline_public, "boolean", `${slug} needs outline_public flag`);
+    if (c.outline_public) {
+      assert.ok(c.curriculum.length > 0, `${slug} public outline must list its lessons`);
+      assert.ok(c.lesson_count > 0, `${slug} public outline must report lesson_count`);
+    } else {
+      // 回填学习目标不算公开大纲：不得残留课时数，也不得用学习目标顶替 curriculum。
+      assert.equal(c.curriculum.length, 0, `${slug} must not backfill curriculum`);
+      assert.equal(c.lesson_count, null, `${slug} must not report a lesson_count`);
+    }
+    assert.ok(!("duration_note_zh" in c) && !("duration_note_en" in c), `${slug} has unused duration_note fields`);
     assert.ok(c.source_url.startsWith("https://anthropic-partners.skilljar.com/path/claude-fde/"));
     assert.ok(c.lesson_count === null || c.lesson_count > 0);
   });
@@ -142,5 +152,45 @@ test("home raw HTML links carry the site base prefix", () => {
     for (const href of rawHrefs) {
       assert.ok(href.startsWith("/claude-fde/"), `${p} raw href missing site base: ${href}`);
     }
+  }
+});
+
+test("course without a public outline reports no lesson count and no duplicated outline", () => {
+  const slug = "claude-platform-model-foundations";
+  const c = readJson(`data/courses/${slug}.json`);
+  assert.equal(c.outline_public, false, `${slug} outline_public`);
+  assert.equal(c.lesson_count, null, `${slug} lesson_count`);
+  assert.equal(c.curriculum.length, 0, `${slug} curriculum must stay empty`);
+  assert.ok(Array.isArray(c.learning_objectives) && c.learning_objectives.length >= 3, `${slug} learning objectives`);
+
+  const zh = read(`docs/courses/${slug}.md`);
+  const en = read(`docs/en/courses/${slug}.md`);
+  assert.ok(zh.includes("| 课时数 | 源站未公开 |"), `${slug} zh page must not print a lesson count`);
+  assert.ok(en.includes("| Lessons | Not published by the source |"), `${slug} en page must not print a lesson count`);
+
+  // 「学习要点」与「课程大纲」两节不得是同一份列表（回填学习目标顶替大纲会造成重复）。
+  const zhPoints = zh.match(/## 学习要点\n\n([\s\S]*?)\n\n## /)[1];
+  const zhOutline = zh.match(/## 课程大纲\n\n([\s\S]*?)\n\n## /)[1];
+  assert.notEqual(zhOutline.trim(), zhPoints.trim(), `${slug} zh outline duplicates learning points`);
+  assert.ok(!zhOutline.includes("- "), `${slug} zh outline must not list learning points as lessons`);
+  const enPoints = en.match(/## What you will learn\n\n([\s\S]*?)\n\n## /)[1];
+  const enOutline = en.match(/## Curriculum\n\n([\s\S]*?)\n\n## /)[1];
+  assert.notEqual(enOutline.trim(), enPoints.trim(), `${slug} en outline duplicates learning points`);
+  assert.ok(!enOutline.includes("- "), `${slug} en outline must not list learning points as lessons`);
+
+  // 课时大纲快照同样不得把学习目标当作课时清单。
+  const snapshot = read(`data/lessons/${slug}.md`);
+  assert.doesNotMatch(snapshot, /^- /m, `${slug} lesson snapshot must not list learning points as lessons`);
+});
+
+test("home and course index pages show the total published duration", () => {
+  assert.equal(pathData.total_duration_minutes, 565);
+  for (const [p, label] of [
+    ["docs/index.md", "565"],
+    ["docs/courses/index.md", "565"],
+    ["docs/en/index.md", "565"],
+    ["docs/en/courses/index.md", "565"]
+  ]) {
+    assert.ok(read(p).includes(label), `${p} missing total duration ${label}`);
   }
 });

@@ -15,7 +15,7 @@ For recurring work, team projects, and deliverables that require a high-quality 
 | Item | Detail |
 | --- | --- |
 | Position | Course 3 of 10 |
-| Lessons | 4 |
+| Lessons | Not published by the source |
 | Estimated time | About 60 min |
 | Access | Lessons require a free Skilljar account and sign-in |
 | Source | [Claude Platform & Model Foundations](https://anthropic-partners.skilljar.com/path/claude-fde/claude-platform-model-foundations) |
@@ -29,10 +29,7 @@ For recurring work, team projects, and deliverables that require a high-quality 
 
 ## Curriculum
 
-- Select the appropriate Claude entry point and feature set for a given professional task
-- Differentiate Haiku, Sonnet, and Opus models by their capability characteristics and task fit
-- Match model selection to task requirements, including quality, speed, and volume trade-offs
-- Manage context limitations and use memory features to maintain continuity across sessions
+The source does not publish a curriculum outline for this module, so no lesson list is shown; the public learning objectives are listed under "What you will learn" above.
 
 ## Lesson Content
 
