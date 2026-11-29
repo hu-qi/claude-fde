@@ -125,6 +125,7 @@ async function main() {
       summary_zh: t.summary_zh || "",
       summary_en: meta.about_en,
       points_zh: t.points_zh || [],
+      points_en: t.points_en || [],
       lesson_count: lessons.length || null,
       duration: null,
       duration_note_zh: "源站未公开",

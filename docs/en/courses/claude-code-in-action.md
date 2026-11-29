@@ -22,10 +22,10 @@ Claude Code in Action teaches you to run Claude past the quick task and trust th
 
 ## What you will learn
 
-- 用计划模式与压缩策略引导长时间会话
-- 写出 Claude 会持续遵循的 CLAUDE.md 与验证型 Skills
-- 用权限模式与 Hooks 强制执行不可跳过的规则
-- 通过定时任务、GitHub Actions 与插件实现自动化并验证结果
+- Steer long-running sessions with plan mode and compaction strategies
+- Write CLAUDE.md files and verification Skills that Claude keeps following
+- Enforce non-skippable rules with permission modes and Hooks
+- Automate and verify results with scheduled tasks, GitHub Actions, and plugins
 
 ## Curriculum
 

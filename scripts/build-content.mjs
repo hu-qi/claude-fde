@@ -16,6 +16,9 @@ for (const slug of pathData.course_slugs) {
 
 const ROLE_ZH = "Claude Forward Deployed Engineer";
 const ROLE_EN = "Claude Forward Deployed Engineer";
+// 与 docs/.vitepress/config.mts 的 base 保持一致；VitePress 不改写 raw HTML 内的绝对链接，
+// 因此首页 CTA 等原生 <a href> 必须显式带 base 前缀，否则 Pages 部署后会 404。
+const SITE_BASE = "/claude-fde/";
 
 function escapeYaml(s = "") {
   return s.replace(/"/g, '\\"');
@@ -110,7 +113,7 @@ ${sourceFooter("zh", c)}
 `;
   }
   const outline = outlineMd("en", c.curriculum);
-  const points = (c.points_zh || []).map((p) => `- ${p}`).join("\n");
+  const points = (c.points_en || []).map((p) => `- ${p}`).join("\n");
   return `---
 title: "${escapeYaml(c.title_en)}"
 description: "${escapeYaml(c.tagline_en)}"
@@ -169,9 +172,9 @@ titleTemplate: Claude Forward Deployed Engineer 学习路径
 把 Anthropic 的 **Claude Forward Deployed Engineer** 学习路径整理为结构化中文教程：1 个路径总览 + 10 门课程，默认简体中文，保留[英文原版](/en/)。
 
 <div class="home-actions">
-  <a class="btn primary" href="/courses/claude-code-101">从 Claude Code 入门开始</a>
-  <a class="btn" href="/glossary">术语表</a>
-  <a class="btn" href="/en/">English</a>
+  <a class="btn primary" href="${SITE_BASE}courses/claude-code-101">从 Claude Code 入门开始</a>
+  <a class="btn" href="${SITE_BASE}glossary">术语表</a>
+  <a class="btn" href="${SITE_BASE}en/">English</a>
 </div>
 
 ## 学习路径概览
@@ -216,9 +219,9 @@ titleTemplate: Claude Forward Deployed Engineer
 A structured guide to Anthropic's **Claude Forward Deployed Engineer** learning path: one path overview and ten courses. Chinese is the default language; this is the English edition.
 
 <div class="home-actions">
-  <a class="btn primary" href="/en/courses/claude-code-101">Start with Claude Code 101</a>
-  <a class="btn" href="/en/glossary">Glossary</a>
-  <a class="btn" href="/">中文</a>
+  <a class="btn primary" href="${SITE_BASE}en/courses/claude-code-101">Start with Claude Code 101</a>
+  <a class="btn" href="${SITE_BASE}en/glossary">Glossary</a>
+  <a class="btn" href="${SITE_BASE}">中文</a>
 </div>
 
 ## Path overview

@@ -22,10 +22,10 @@ Claude Code 101 is designed for developers who are either new to software engine
 
 ## What you will learn
 
-- 说明 AI 编程 Agent 与聊天式 AI 工具的区别
-- 安装 Claude Code 并完成第一个提示
-- 掌握 explore → plan → code → commit 日常流程
-- 用 CLAUDE.md、Subagents、Skills、MCP、Hooks 定制工作流
+- Explain how AI coding agents differ from chat-based AI tools
+- Install Claude Code and complete your first prompt
+- Use the explore → plan → code → commit daily workflow
+- Customize your workflow with CLAUDE.md, subagents, Skills, MCP, and Hooks
 
 ## Curriculum
 

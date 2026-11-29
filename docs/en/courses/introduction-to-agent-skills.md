@@ -22,10 +22,10 @@ In this course, you'll learn how to stop repeating yourself and start teaching C
 
 ## What you will learn
 
-- 说清 Skills 与 CLAUDE.md、Hooks、Subagents 的差异
-- 从零创建并配置单文件与多文件 Skill
-- 通过仓库、插件与企业管理设置分享与分发 Skills
-- 将 Skills 接入 Subagent 并排查常见问题
+- Explain how Skills differ from CLAUDE.md, Hooks, and subagents
+- Create and configure single-file and multi-file Skills from scratch
+- Share and distribute Skills via repositories, plugins, and enterprise settings
+- Wire Skills into subagents and troubleshoot common issues
 
 ## Curriculum
 

@@ -13,6 +13,12 @@
     "依据质量、速度与吞吐量权衡选择模型",
     "管理上下文限制，并用记忆功能保持跨会话连续性"
   ],
+  "points_en": [
+    "Select the appropriate Claude entry point and feature set for a given professional task",
+    "Differentiate Haiku, Sonnet, and Opus by capability characteristics and task fit",
+    "Choose a model by weighing quality, speed, and throughput",
+    "Manage context limits and use memory features for cross-session continuity"
+  ],
   "lesson_count": 4,
   "duration": null,
   "duration_note_zh": "源站未公开",

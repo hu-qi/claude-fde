@@ -13,6 +13,12 @@
     "实现 MCP 客户端并调用工具、资源与提示",
     "掌握与传输方式无关的消息通信模型"
   ],
+  "points_en": [
+    "Understand the MCP architecture and its three core primitives",
+    "Build and inspect an MCP server with the Python SDK",
+    "Implement an MCP client that calls tools, resources, and prompts",
+    "Master the transport-agnostic message model"
+  ],
   "lesson_count": 14,
   "duration": null,
   "duration_note_zh": "源站未公开",

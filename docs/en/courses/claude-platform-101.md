@@ -22,10 +22,10 @@ There's a wide gap between chatting with Claude in a browser tab and building Cl
 
 ## What you will learn
 
-- 发出第一次 API 调用并读懂结构化响应
-- 依据成本与延迟权衡选择 Opus、Sonnet、Haiku
-- 亲手实现 Agent 循环，理解工具调用与思考机制
-- 用内置工具、Skills、MCP 与托管 Agent 扩展能力
+- Make your first API call and read the structured response
+- Choose between Opus, Sonnet, and Haiku by weighing cost and latency
+- Implement the agent loop and understand tool use and thinking
+- Extend agents with built-in tools, Skills, MCP, and managed agents
 
 ## Curriculum
 

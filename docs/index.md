@@ -11,9 +11,9 @@ titleTemplate: Claude Forward Deployed Engineer 学习路径
 把 Anthropic 的 **Claude Forward Deployed Engineer** 学习路径整理为结构化中文教程：1 个路径总览 + 10 门课程，默认简体中文，保留[英文原版](/en/)。
 
 <div class="home-actions">
-  <a class="btn primary" href="/courses/claude-code-101">从 Claude Code 入门开始</a>
-  <a class="btn" href="/glossary">术语表</a>
-  <a class="btn" href="/en/">English</a>
+  <a class="btn primary" href="/claude-fde/courses/claude-code-101">从 Claude Code 入门开始</a>
+  <a class="btn" href="/claude-fde/glossary">术语表</a>
+  <a class="btn" href="/claude-fde/en/">English</a>
 </div>
 
 ## 学习路径概览

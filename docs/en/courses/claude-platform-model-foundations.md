@@ -22,10 +22,10 @@ For recurring work, team projects, and deliverables that require a high-quality 
 
 ## What you will learn
 
-- 为给定的专业任务选择合适的 Claude 入口与功能集
-- 区分 Haiku、Sonnet 与 Opus 的能力特征与任务适配
-- 依据质量、速度与吞吐量权衡选择模型
-- 管理上下文限制，并用记忆功能保持跨会话连续性
+- Select the appropriate Claude entry point and feature set for a given professional task
+- Differentiate Haiku, Sonnet, and Opus by capability characteristics and task fit
+- Choose a model by weighing quality, speed, and throughput
+- Manage context limits and use memory features for cross-session continuity
 
 ## Curriculum
 

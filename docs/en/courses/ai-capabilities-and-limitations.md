@@ -22,10 +22,10 @@ This course gives learners a working mental model of how modern generative AI sy
 
 ## What you will learn
 
-- 理解“下一个 Token 预测”如何塑造模型行为
-- 认识知识、工作记忆与可控性三大机器特性
-- 用能力—局限连续体定位任务风险
-- 针对不同类型的意外输出采取对应修正策略
+- Understand how next-token prediction shapes model behavior
+- Recognize the three machine properties: knowledge, working memory, and steerability
+- Use the capability-to-limitation continuum to gauge task risk
+- Apply targeted fixes to different kinds of unexpected output
 
 ## Curriculum
 

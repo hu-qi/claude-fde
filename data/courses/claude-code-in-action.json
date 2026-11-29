@@ -13,6 +13,12 @@
     "用权限模式与 Hooks 强制执行不可跳过的规则",
     "通过定时任务、GitHub Actions 与插件实现自动化并验证结果"
   ],
+  "points_en": [
+    "Steer long-running sessions with plan mode and compaction strategies",
+    "Write CLAUDE.md files and verification Skills that Claude keeps following",
+    "Enforce non-skippable rules with permission modes and Hooks",
+    "Automate and verify results with scheduled tasks, GitHub Actions, and plugins"
+  ],
   "lesson_count": 10,
   "duration": null,
   "duration_note_zh": "源站未公开",

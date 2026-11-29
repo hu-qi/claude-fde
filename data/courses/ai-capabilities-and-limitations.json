@@ -13,6 +13,12 @@
     "用能力—局限连续体定位任务风险",
     "针对不同类型的意外输出采取对应修正策略"
   ],
+  "points_en": [
+    "Understand how next-token prediction shapes model behavior",
+    "Recognize the three machine properties: knowledge, working memory, and steerability",
+    "Use the capability-to-limitation continuum to gauge task risk",
+    "Apply targeted fixes to different kinds of unexpected output"
+  ],
   "lesson_count": 14,
   "duration": null,
   "duration_note_zh": "源站未公开",

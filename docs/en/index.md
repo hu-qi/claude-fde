@@ -11,9 +11,9 @@ titleTemplate: Claude Forward Deployed Engineer
 A structured guide to Anthropic's **Claude Forward Deployed Engineer** learning path: one path overview and ten courses. Chinese is the default language; this is the English edition.
 
 <div class="home-actions">
-  <a class="btn primary" href="/en/courses/claude-code-101">Start with Claude Code 101</a>
-  <a class="btn" href="/en/glossary">Glossary</a>
-  <a class="btn" href="/">中文</a>
+  <a class="btn primary" href="/claude-fde/en/courses/claude-code-101">Start with Claude Code 101</a>
+  <a class="btn" href="/claude-fde/en/glossary">Glossary</a>
+  <a class="btn" href="/claude-fde/">中文</a>
 </div>
 
 ## Path overview

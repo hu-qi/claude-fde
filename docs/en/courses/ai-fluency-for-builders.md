@@ -22,10 +22,10 @@ At Anthropic, we believe that empowering people with AI, and ensuring that AI ma
 
 ## What you will learn
 
-- 掌握 4D 框架并应用到构建者的日常任务
-- 把 AI 能力与局限纳入技术选型与方案判断
-- 提升对代码与用户体验的辨别力
-- 为自己交付的成果承担最终责任
+- Apply the 4D Framework to everyday builder tasks
+- Factor AI capabilities and limitations into technology and design decisions
+- Sharpen discernment for both code and user experience
+- Take final responsibility for the solutions you ship
 
 ## Curriculum
 

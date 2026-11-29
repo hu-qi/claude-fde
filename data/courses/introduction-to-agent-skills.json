@@ -13,6 +13,12 @@
     "通过仓库、插件与企业管理设置分享与分发 Skills",
     "将 Skills 接入 Subagent 并排查常见问题"
   ],
+  "points_en": [
+    "Explain how Skills differ from CLAUDE.md, Hooks, and subagents",
+    "Create and configure single-file and multi-file Skills from scratch",
+    "Share and distribute Skills via repositories, plugins, and enterprise settings",
+    "Wire Skills into subagents and troubleshoot common issues"
+  ],
   "lesson_count": 6,
   "duration": null,
   "duration_note_zh": "源站未公开",

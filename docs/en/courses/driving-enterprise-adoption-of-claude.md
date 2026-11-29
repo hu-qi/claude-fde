@@ -22,10 +22,10 @@ Successfully implementing Claude for Enterprise requires strategic change manage
 
 ## What you will learn
 
-- 用“激活—加速—扩展”三阶段框架规划企业落地
-- 组建成功团队并完成 Claude 开通与预配置
-- 建立卓越中心与持续的培训培训者机制
-- 衡量影响、庆祝成果并迭代扩展新用例
+- Plan enterprise rollout with the Activation–Acceleration–Expansion framework
+- Assemble a success team and complete Claude provisioning
+- Build a Center of Excellence and sustain train-the-trainer enablement
+- Measure impact, celebrate wins, and iterate into new use cases
 
 ## Curriculum
 

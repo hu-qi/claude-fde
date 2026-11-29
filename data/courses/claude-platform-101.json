@@ -13,6 +13,12 @@
     "亲手实现 Agent 循环，理解工具调用与思考机制",
     "用内置工具、Skills、MCP 与托管 Agent 扩展能力"
   ],
+  "points_en": [
+    "Make your first API call and read the structured response",
+    "Choose between Opus, Sonnet, and Haiku by weighing cost and latency",
+    "Implement the agent loop and understand tool use and thinking",
+    "Extend agents with built-in tools, Skills, MCP, and managed agents"
+  ],
   "lesson_count": 14,
   "duration": null,
   "duration_note_zh": "源站未公开",

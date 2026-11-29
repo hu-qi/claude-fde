@@ -1,4 +1,4 @@
-// 中文翻译与术语表。格式：slug -> { title_zh, tagline_zh, summary_zh, points_zh, lessons_zh }
+// 中文翻译与术语表。格式：slug -> { title_zh, tagline_zh, summary_zh, points_zh, points_en, lessons_zh }
 // lessons_zh 以英文原始标题为键，值为中文标题；同一英文标题在课程内复用同一译文。
 export const glossary = {
   "Agent": "Agent（智能体）",
@@ -27,6 +27,12 @@ export const courses = {
       "用能力—局限连续体定位任务风险",
       "针对不同类型的意外输出采取对应修正策略"
     ],
+    points_en: [
+      "Understand how next-token prediction shapes model behavior",
+      "Recognize the three machine properties: knowledge, working memory, and steerability",
+      "Use the capability-to-limitation continuum to gauge task risk",
+      "Apply targeted fixes to different kinds of unexpected output"
+    ],
     lessons_zh: {
       "Getting started": "入门",
       "Intro to AI Capabilities and Limitations": "课程导读：AI 能力与局限",
@@ -53,6 +59,12 @@ export const courses = {
       "把 AI 能力与局限纳入技术选型与方案判断",
       "提升对代码与用户体验的辨别力",
       "为自己交付的成果承担最终责任"
+    ],
+    points_en: [
+      "Apply the 4D Framework to everyday builder tasks",
+      "Factor AI capabilities and limitations into technology and design decisions",
+      "Sharpen discernment for both code and user experience",
+      "Take final responsibility for the solutions you ship"
     ],
     lessons_zh: {
       "Introduction and AI Fluency framework": "导论与 AI 素养框架",
@@ -84,6 +96,12 @@ export const courses = {
       "依据质量、速度与吞吐量权衡选择模型",
       "管理上下文限制，并用记忆功能保持跨会话连续性"
     ],
+    points_en: [
+      "Select the appropriate Claude entry point and feature set for a given professional task",
+      "Differentiate Haiku, Sonnet, and Opus by capability characteristics and task fit",
+      "Choose a model by weighing quality, speed, and throughput",
+      "Manage context limits and use memory features for cross-session continuity"
+    ],
     lessons_zh: {
       "为给定的专业任务选择合适的 Claude 入口与功能集": "为给定的专业任务选择合适的 Claude 入口与功能集",
       "区分 Haiku、Sonnet 与 Opus 的能力特征与任务适配": "区分 Haiku、Sonnet 与 Opus 的能力特征与任务适配",
@@ -101,6 +119,12 @@ export const courses = {
       "依据成本与延迟权衡选择 Opus、Sonnet、Haiku",
       "亲手实现 Agent 循环，理解工具调用与思考机制",
       "用内置工具、Skills、MCP 与托管 Agent 扩展能力"
+    ],
+    points_en: [
+      "Make your first API call and read the structured response",
+      "Choose between Opus, Sonnet, and Haiku by weighing cost and latency",
+      "Implement the agent loop and understand tool use and thinking",
+      "Extend agents with built-in tools, Skills, MCP, and managed agents"
     ],
     lessons_zh: {
       "What is the Claude Platform?": "Claude 平台是什么",
@@ -134,6 +158,12 @@ export const courses = {
       "掌握 explore → plan → code → commit 日常流程",
       "用 CLAUDE.md、Subagents、Skills、MCP、Hooks 定制工作流"
     ],
+    points_en: [
+      "Explain how AI coding agents differ from chat-based AI tools",
+      "Install Claude Code and complete your first prompt",
+      "Use the explore → plan → code → commit daily workflow",
+      "Customize your workflow with CLAUDE.md, subagents, Skills, MCP, and Hooks"
+    ],
     lessons_zh: {
       "What is Claude Code?": "什么是 Claude Code",
       "How Claude Code works": "Claude Code 如何工作",
@@ -164,6 +194,12 @@ export const courses = {
       "用权限模式与 Hooks 强制执行不可跳过的规则",
       "通过定时任务、GitHub Actions 与插件实现自动化并验证结果"
     ],
+    points_en: [
+      "Steer long-running sessions with plan mode and compaction strategies",
+      "Write CLAUDE.md files and verification Skills that Claude keeps following",
+      "Enforce non-skippable rules with permission modes and Hooks",
+      "Automate and verify results with scheduled tasks, GitHub Actions, and plugins"
+    ],
     lessons_zh: {
       "Steer the Work": "掌控工作",
       "Steering Long Sessions": "引导长会话",
@@ -192,6 +228,12 @@ export const courses = {
       "用 Python SDK 搭建并检查 MCP 服务器",
       "实现 MCP 客户端并调用工具、资源与提示",
       "掌握与传输方式无关的消息通信模型"
+    ],
+    points_en: [
+      "Understand the MCP architecture and its three core primitives",
+      "Build and inspect an MCP server with the Python SDK",
+      "Implement an MCP client that calls tools, resources, and prompts",
+      "Master the transport-agnostic message model"
     ],
     lessons_zh: {
       "Introduction": "导论",
@@ -225,6 +267,12 @@ export const courses = {
       "通过仓库、插件与企业管理设置分享与分发 Skills",
       "将 Skills 接入 Subagent 并排查常见问题"
     ],
+    points_en: [
+      "Explain how Skills differ from CLAUDE.md, Hooks, and subagents",
+      "Create and configure single-file and multi-file Skills from scratch",
+      "Share and distribute Skills via repositories, plugins, and enterprise settings",
+      "Wire Skills into subagents and troubleshoot common issues"
+    ],
     lessons_zh: {
       "What are skills?": "什么是 Skills",
       "Creating your first skill": "创建你的第一个 Skill",
@@ -244,6 +292,12 @@ export const courses = {
       "设计试点、采集基线并衡量 ROI",
       "分阶段推广并管理变革与内部布道者",
       "提前规避常见失败模式，落地 30 天激活计划"
+    ],
+    points_en: [
+      "Identify and qualify use cases, separating structural from marginal ROI",
+      "Design pilots, capture baselines, and measure ROI",
+      "Roll out in phases while managing change and internal champions",
+      "Preempt common failure modes and deliver a 30-day activation plan"
     ],
     lessons_zh: {
       "Use case identification and qualification": "用例识别与筛选",
@@ -265,6 +319,12 @@ export const courses = {
       "组建成功团队并完成 Claude 开通与预配置",
       "建立卓越中心与持续的培训培训者机制",
       "衡量影响、庆祝成果并迭代扩展新用例"
+    ],
+    points_en: [
+      "Plan enterprise rollout with the Activation–Acceleration–Expansion framework",
+      "Assemble a success team and complete Claude provisioning",
+      "Build a Center of Excellence and sustain train-the-trainer enablement",
+      "Measure impact, celebrate wins, and iterate into new use cases"
     ],
     lessons_zh: {
       "Introduction": "导论",

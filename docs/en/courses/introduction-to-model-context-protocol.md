@@ -22,10 +22,10 @@ This course provides comprehensive coverage of the Model Context Protocol (MCP),
 
 ## What you will learn
 
-- 理解 MCP 架构与三大核心原语
-- 用 Python SDK 搭建并检查 MCP 服务器
-- 实现 MCP 客户端并调用工具、资源与提示
-- 掌握与传输方式无关的消息通信模型
+- Understand the MCP architecture and its three core primitives
+- Build and inspect an MCP server with the Python SDK
+- Implement an MCP client that calls tools, resources, and prompts
+- Master the transport-agnostic message model
 
 ## Curriculum
 

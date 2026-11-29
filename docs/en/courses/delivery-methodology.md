@@ -22,10 +22,10 @@ This course is about the engagement, not just the tool. What makes a Claude Code
 
 ## What you will learn
 
-- 识别并筛选用例，区分结构性收益与边际收益
-- 设计试点、采集基线并衡量 ROI
-- 分阶段推广并管理变革与内部布道者
-- 提前规避常见失败模式，落地 30 天激活计划
+- Identify and qualify use cases, separating structural from marginal ROI
+- Design pilots, capture baselines, and measure ROI
+- Roll out in phases while managing change and internal champions
+- Preempt common failure modes and deliver a 30-day activation plan
 
 ## Curriculum
 

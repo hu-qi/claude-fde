@@ -13,6 +13,12 @@
     "掌握 explore → plan → code → commit 日常流程",
     "用 CLAUDE.md、Subagents、Skills、MCP、Hooks 定制工作流"
   ],
+  "points_en": [
+    "Explain how AI coding agents differ from chat-based AI tools",
+    "Install Claude Code and complete your first prompt",
+    "Use the explore → plan → code → commit daily workflow",
+    "Customize your workflow with CLAUDE.md, subagents, Skills, MCP, and Hooks"
+  ],
   "lesson_count": 13,
   "duration": null,
   "duration_note_zh": "源站未公开",
