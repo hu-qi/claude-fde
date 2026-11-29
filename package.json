@@ -1,0 +1,20 @@
+{
+  "name": "claude-fde",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Claude Forward Deployed Engineer 学习路径中文教程站点",
+  "type": "module",
+  "scripts": {
+    "fetch": "node scripts/fetch-source.mjs",
+    "content": "node scripts/build-content.mjs",
+    "dev": "pnpm content && vitepress dev docs",
+    "build": "pnpm content && vitepress build docs",
+    "preview": "vitepress preview docs",
+    "check:links": "node scripts/check-links.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  },
+  "packageManager": "pnpm@9.15.0"
+}
