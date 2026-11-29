@@ -10,9 +10,10 @@
 - [x] T8 数据与页面完整性测试 `tests/content.test.mjs`
 - [x] T9 GitHub Actions Pages 部署工作流（因 workflow scope 缺失，以 `specs/issue-2/deploy-pages.yml.txt` 模板交付）
 - [x] T10 构建验证：`pnpm build`、`pnpm check:links`、`pnpm test`
+- [x] T11 解析路径页公开的各课程时长（60/45/60/90/60/60/60/30/40/60 分钟，合计 565 分钟≈9.5 小时），写入 `data/courses/*.json` 并重新生成页面
 
 ## 后续（依赖外部权限）
 
-- [ ] T11 为登录渠道补充 `workflow` scope（或改绑 PAT），推送 `.github/workflows/deploy-pages.yml`
-- [ ] T12 仓库 Settings → Pages → Source = GitHub Actions，确认首次部署
-- [ ] T13 sre 验收线上根路径与 `/en/` 返回 200；qa 做质量门禁
+- [ ] T12 为登录渠道补充 `workflow` scope（或改绑 PAT），推送 `.github/workflows/deploy-pages.yml`
+- [ ] T13 仓库 Settings → Pages → Source = GitHub Actions，确认首次部署
+- [ ] T14 sre 验收线上根路径与 `/en/` 返回 200；qa 做质量门禁
