@@ -31,7 +31,7 @@ scripts/
   build-content.mjs            # 由 data 生成 zh/en Markdown 页面
   check-links.mjs              # 站内死链 + source_url 可达性检查
 specs/issue-2/                 # 本 Issue 的需求、方案与任务拆解
-.github/workflows/deploy-pages.yml
+specs/issue-2/deploy-pages.yml.txt  # Pages 工作流模板（待 workflow scope 就绪后复制到 .github/workflows/）
 NOTICE.md                      # 来源与版权声明
 ```
 
@@ -57,7 +57,7 @@ pnpm content    # 由 data 重新生成 docs 页面
 
 ## 部署
 
-推送到 `main` 触发 `.github/workflows/deploy-pages.yml`：`pnpm install` → `pnpm build` → 链接检查 → 上传 artifact → `deploy-pages`。
+将 `specs/issue-2/deploy-pages.yml.txt` 复制为 `.github/workflows/deploy-pages.yml` 后，推送到 `main` 触发部署：`pnpm install` → `pnpm build` → 链接检查 → 上传 artifact → `deploy-pages`。
 
 需要在仓库 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**。
 

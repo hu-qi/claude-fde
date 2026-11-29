@@ -41,7 +41,7 @@
 
 ## 前置条件与阻断风险
 
-- 平台预检：当前登录授权渠道未包含 `workflow` scope，**包含 `.github/workflows/` 的推送会被 GitHub 拒绝**。需管理员为登录渠道补充 `workflow` scope 并重新授权，或改绑具备 `workflow` 权限的 PAT。该风险在编码前已告知用户（见 Issue 评论），不阻塞站点其余部分开发。
+- 平台预检：当前登录授权渠道未包含 `workflow` scope，**包含 `.github/workflows/` 的推送会被 GitHub 拒绝**。需管理员为登录渠道补充 `workflow` scope 并重新授权，或改绑具备 `workflow` 权限的 PAT。该风险在编码前已告知用户（见 Issue 评论），不阻塞站点其余部分开发。当前工作流以 `specs/issue-2/deploy-pages.yml.txt` 模板形式交付，权限就绪后复制到 `.github/workflows/deploy-pages.yml` 即可生效。
 - GitHub Pages Source 需设置为 **GitHub Actions**（首次部署前由仓库管理员确认）。
 - 源站结构可能改版导致选择器失效：选择器集中在 `scripts/fetch-source.mjs`，失败时保留上次 `data/` 快照并手工补录。
 

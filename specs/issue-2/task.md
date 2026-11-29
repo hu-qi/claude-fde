@@ -8,7 +8,7 @@
 - [x] T6 主题样式与站点资源（logo/favicon）
 - [x] T7 链接检查 `scripts/check-links.mjs`（站内死链 + source_url 可达）
 - [x] T8 数据与页面完整性测试 `tests/content.test.mjs`
-- [x] T9 GitHub Actions Pages 部署工作流
+- [x] T9 GitHub Actions Pages 部署工作流（因 workflow scope 缺失，以 `specs/issue-2/deploy-pages.yml.txt` 模板交付）
 - [x] T10 构建验证：`pnpm build`、`pnpm check:links`、`pnpm test`
 
 ## 后续（依赖外部权限）
