@@ -1,0 +1,71 @@
+{
+  "slug": "introduction-to-agent-skills",
+  "order": 8,
+  "title_zh": "Agent Skills 入门",
+  "title_en": "Introduction to agent skills",
+  "tagline_zh": "在 Claude Code 中构建、配置并分享 Skills——让 Claude 在合适的任务、合适的时机自动应用的可复用 Markdown 指令。",
+  "tagline_en": "Learn how to build, configure, and share Skills in Claude Code — reusable markdown instructions that Claude automatically applies to the right tasks at the right time. This course takes you from creating your first Skill to distributing them across teams and troubleshooting common issues.",
+  "summary_zh": "本课程帮你告别重复交代，把要求一次性“教”给 Claude。你将了解 Skills 是什么，以及它与 CLAUDE.md、Hooks、Subagents 等其他 Claude Code 定制方式的区别；从零创建第一个 Skill，编写 SKILL.md frontmatter、设计能可靠触发匹配的描述并组织技能目录。进一步，你会学习如何把 Skills 提交到仓库与团队共享、通过插件更广泛地分发、用企业管理设置在全组织部署，并将 Skills 接入自定义 Subagent 以实现隔离执行，同时排查常见问题。",
+  "summary_en": "In this course, you'll learn how to stop repeating yourself and start teaching Claude once. You'll discover what Skills are and how they differ from other Claude Code customization options like CLAUDE.md, hooks, and subagents. You'll create your first Skill from scratch &mdash; writing the SKILL.md frontmatter, crafting effective descriptions that reliably trigger matching, and organizing your skill directory with progressive disclosure to keep context windows efficient. You'll also explore advanced configuration options like restricting tool access with allowed-tools and using scripts that execute without consuming context. Beyond building individual Skills, you'll learn how to share them with your team by committing them to a repository, distribute them more broadly through plugins, and deploy them organization-wide using enterprise managed settings. You'll see how to wire Skills into custom subagents for isolated, expert task delegation, and you'll walk through a complete troubleshooting guide for diagnosing issues &mdash; from skills that won't trigger to priority conflicts and runtime errors. By the end, you'll have the knowledge to build a full Skills-based workflow that keeps Claude consistent, context-efficient, and aligned with your team's standards.",
+  "points_zh": [
+    "说清 Skills 与 CLAUDE.md、Hooks、Subagents 的差异",
+    "从零创建并配置单文件与多文件 Skill",
+    "通过仓库、插件与企业管理设置分享与分发 Skills",
+    "将 Skills 接入 Subagent 并排查常见问题"
+  ],
+  "points_en": [
+    "Explain how Skills differ from CLAUDE.md, Hooks, and subagents",
+    "Create and configure single-file and multi-file Skills from scratch",
+    "Share and distribute Skills via repositories, plugins, and enterprise settings",
+    "Wire Skills into subagents and troubleshoot common issues"
+  ],
+  "lesson_count": 6,
+  "duration_minutes": 30,
+  "duration_zh": "约 30 分钟",
+  "duration_en": "About 30 min",
+  "duration": "30 min",
+  "access": "login-required",
+  "outline_public": true,
+  "curriculum": [
+    {
+      "type": "lesson",
+      "title_en": "What are skills?",
+      "title_zh": "什么是 Skills",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Creating your first skill",
+      "title_zh": "创建你的第一个 Skill",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Configuration and multi-file skills",
+      "title_zh": "配置与多文件 Skills",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Skills vs. other Claude Code features",
+      "title_zh": "Skills 与其他 Claude Code 特性的区别",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Sharing skills",
+      "title_zh": "分享 Skills",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Troubleshooting skills",
+      "title_zh": "排查 Skills 常见问题",
+      "kind": "lesson-modular"
+    }
+  ],
+  "source_url": "https://anthropic-partners.skilljar.com/path/claude-fde/introduction-to-agent-skills",
+  "path_url": "https://anthropic-partners.skilljar.com/path/claude-fde",
+  "source_site": "Skilljar / Anthropic Education",
+  "fetched_at": "2026-11-29T18:50:55.792Z"
+}

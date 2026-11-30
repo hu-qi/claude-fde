@@ -1,0 +1,77 @@
+{
+  "slug": "delivery-methodology",
+  "order": 9,
+  "title_zh": "交付方法论",
+  "title_en": "Delivery Methodology",
+  "tagline_zh": "技术部署只是较容易的部分。本课程覆盖完整交付方法论：筛选用例、设计试点、建立基线、管理采用、赋能布道者，并提前规避导致项目失败的模式。",
+  "tagline_en": "The technical deployment is the easier part. This course covers the full delivery methodology: qualifying use cases for structural ROI, designing pilots, capturing baselines, managing adoption, enabling champions, and getting ahead of the failure modes that derail engagements.",
+  "summary_zh": "本课程讲的是“交付项目”本身，而不只是工具。决定一次 Claude Code 激活能否成功、能否拿出值得向高管汇报的成果，靠的是方法论；技术工作只是入场券。课程从用例识别与筛选讲起，引入本学习路径中最有价值的区分之一：结构性收益与边际收益。边际收益是同样的工作跑得更快，是真实的生产力提升，但很难在 30 天窗口内支撑 CIO 级别的商业论证；结构性收益则是工作单元本身发生改变，例如原本需要 4 人 6 周的任务变成 2 人 2 周，这在第 30 天之前就可衡量、在汇报时也站得住脚。",
+  "summary_en": "This course is about the engagement, not just the tool. What makes a Claude Code activation succeed, or fail to produce a result worth presenting to an executive, is methodology. The technical work is table stakes. This is the layer on top of it. The course starts with use case qualification and one of the most useful distinctions in the learning path: structural gain versus marginal gain. Marginal gain: the same work runs faster. Real productivity improvement, but hard to anchor a CIO-level business case to in a 30-day window Structural gain: the unit of work itself changes. A task that required a team of four and six weeks now takes two developers and two weeks, that's measurable before Day 30 and defensible at the readout From there, the course covers the full engagement arc: Use case qualification: four criteria (volume, complexity, measurability, developer readiness) that separate a pilot-worthy use case from a wishlist item Pilot design: cohort selection, scope, duration, and success criteria that produce an answer at Day 30, not just a good feeling ROI measurement: baseline capture before Day 1 (without pre-pilot data, there's no denominator for the ROI calculation), which productivity metrics hold up under scrutiny, and how to build a narrative a CIO finds credible Phased rollout and adoption: the shift from supervised use to agentic delegation doesn't happen automatically, the course covers how to design it into the activation from the start Champion enablement: who to identify, how to invest in CLAUDE.md and internal documentation as deployment infrastructure, and how to set the champion up to maintain the deployment after you leave Common failure modes and how to get ahead of them before they become problems The course also includes a walkthrough of a 30-day activation, the pre-kickoff window, the weekly rhythm with CoE touchpoints and office hours, the Day 30 showcase, and the plugin and documentation handoff. Your artifact is the Delivery Plan Pack: use case qualification, pilot design, ROI scorecard, and champion plan, completed for a sample client brief. Time In Skilljar (Measured) 1 Hour 13 Minutes Practice & Artifact Building (Estimated Time In Skilljar) 1 Hour 10 Minutes",
+  "points_zh": [
+    "识别并筛选用例，区分结构性收益与边际收益",
+    "设计试点、采集基线并衡量 ROI",
+    "分阶段推广并管理变革与内部布道者",
+    "提前规避常见失败模式，落地 30 天激活计划"
+  ],
+  "points_en": [
+    "Identify and qualify use cases, separating structural from marginal ROI",
+    "Design pilots, capture baselines, and measure ROI",
+    "Roll out in phases while managing change and internal champions",
+    "Preempt common failure modes and deliver a 30-day activation plan"
+  ],
+  "lesson_count": 7,
+  "duration_minutes": 40,
+  "duration_zh": "约 40 分钟",
+  "duration_en": "About 40 min",
+  "duration": "40 min",
+  "access": "login-required",
+  "outline_public": true,
+  "curriculum": [
+    {
+      "type": "lesson",
+      "title_en": "Use case identification and qualification",
+      "title_zh": "用例识别与筛选",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Pilot design",
+      "title_zh": "试点设计",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "ROI measurement",
+      "title_zh": "ROI 衡量",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Phased rollout and change management",
+      "title_zh": "分阶段推广与变革管理",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Champion enablement and internal documentation",
+      "title_zh": "内部布道者赋能与文档沉淀",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Preempting common failure modes",
+      "title_zh": "预防常见失败模式",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "30-day Claude Code activation",
+      "title_zh": "30 天 Claude Code 激活计划",
+      "kind": "lesson-modular"
+    }
+  ],
+  "source_url": "https://anthropic-partners.skilljar.com/path/claude-fde/delivery-methodology",
+  "path_url": "https://anthropic-partners.skilljar.com/path/claude-fde",
+  "source_site": "Skilljar / Anthropic Education",
+  "fetched_at": "2026-11-29T18:50:55.792Z"
+}

@@ -1,0 +1,143 @@
+{
+  "slug": "driving-enterprise-adoption-of-claude",
+  "order": 10,
+  "title_zh": "推动企业采用 Claude",
+  "title_en": "Driving enterprise adoption of Claude",
+  "tagline_zh": "学习最成功的企业客户用来推动组织转型的三阶段框架——从技术配置到持续的 AI 采用。",
+  "tagline_en": "Learn the three-phase framework our most successful enterprise customers use to transform their organizations with Claude—from technical setup through sustained AI adoption.",
+  "summary_zh": "在企业中成功落地 Claude 需要战略性的变革管理，把技术部署转化为可衡量的业务成果。本课程为实施负责人提供推动组织持续采用 AI 所需的框架与工具，并包含可立即使用的资源，例如技术配置清单、针对组织特点的采用策略模板等。课程以“激活—加速—扩展”三阶段为主线，覆盖组建成功团队、开通 Claude、营造变革文化、组织赋能、建立卓越中心、持续开展培训培训者、衡量影响并迭代等关键动作。",
+  "summary_en": "Successfully implementing Claude for Enterprise requires strategic change management that transforms technology deployment into measurable business outcomes. This course provides implementation leaders with the framework and tools they need to drive sustained AI adoption across their organizations. The course provides immediately actionable resources including: Technical configuration checklists Organization-specific adoption strategy templates Transformation measurement surveys Communication templates Enablement frameworks Guidance on establishing Champions Programs and Train the Trainer initiatives Drawing from organizational behavior research and insights from Anthropic's most successful enterprise customers, this course addresses the critical gap between purchasing AI technology and achieving transformational results. The curriculum follows a three-phase framework: Activation establishes technical foundations and organizational readiness Acceleration scales impact through structured governance and Centers of Excellence Expansion leverages Claude success for advanced capabilities and transformational use case Participants learn why the productivity J-curve is an expected part of AI transformation, how to create psychologically safe environments for experimentation, and how to establish systematic mechanisms for sharing wins and celebrating progress. Three core principles anchor the approach: leader-led articulation of adoption rationale, fostering organizational growth mindset, and systematic sharing of successes. Designed for project managers, IT leaders, and enablement professionals, this course transforms implementation from technical exercise into strategic organizational capability building, positioning organizations as leaders in AI-augmented work practices.",
+  "points_zh": [
+    "用“激活—加速—扩展”三阶段框架规划企业落地",
+    "组建成功团队并完成 Claude 开通与预配置",
+    "建立卓越中心与持续的培训培训者机制",
+    "衡量影响、庆祝成果并迭代扩展新用例"
+  ],
+  "points_en": [
+    "Plan enterprise rollout with the Activation–Acceleration–Expansion framework",
+    "Assemble a success team and complete Claude provisioning",
+    "Build a Center of Excellence and sustain train-the-trainer enablement",
+    "Measure impact, celebrate wins, and iterate into new use cases"
+  ],
+  "lesson_count": 14,
+  "duration_minutes": 60,
+  "duration_zh": "约 60 分钟",
+  "duration_en": "About 60 min",
+  "duration": "60 min",
+  "access": "login-required",
+  "outline_public": true,
+  "curriculum": [
+    {
+      "type": "section",
+      "title_en": "Introduction",
+      "title_zh": "导论",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "Welcome to Claude for Enterprise",
+      "title_zh": "欢迎使用 Claude for Enterprise",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "section",
+      "title_en": "Phase 1: 'Activation'",
+      "title_zh": "阶段一：激活",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "What is the 'Activation' phase?",
+      "title_zh": "什么是“激活”阶段",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Administrative Pre-work: Assembling Your Success Team",
+      "title_zh": "行政准备：组建你的成功团队",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Provisioning Claude",
+      "title_zh": "开通 Claude",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Creating a culture for successful change management",
+      "title_zh": "营造利于变革管理的文化",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Enabling your organization",
+      "title_zh": "为组织赋能",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Launch 🚀",
+      "title_zh": "正式上线 🚀",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "section",
+      "title_en": "Phase 2: 'Acceleration'",
+      "title_zh": "阶段二：加速",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "What is the 'Acceleration' phase?",
+      "title_zh": "什么是“加速”阶段",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Building a Center of Excellence",
+      "title_zh": "建立卓越中心（CoE）",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Continuous Train the Trainer Enablement",
+      "title_zh": "持续开展“培训培训者”",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "section",
+      "title_en": "Phase 3: 'Expansion'",
+      "title_zh": "阶段三：扩展",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "What is the 'Expansion' phase?",
+      "title_zh": "什么是“扩展”阶段",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Measure impact, celebrate, and iterate",
+      "title_zh": "衡量影响、庆祝成果并持续迭代",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Exploring new products and use cases",
+      "title_zh": "探索新产品与新用例",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Wrap up and thank you",
+      "title_zh": "收尾与致谢",
+      "kind": "lesson-modular"
+    }
+  ],
+  "source_url": "https://anthropic-partners.skilljar.com/path/claude-fde/driving-enterprise-adoption-of-claude",
+  "path_url": "https://anthropic-partners.skilljar.com/path/claude-fde",
+  "source_site": "Skilljar / Anthropic Education",
+  "fetched_at": "2026-11-29T18:50:55.792Z"
+}

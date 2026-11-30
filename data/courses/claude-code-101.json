@@ -1,0 +1,143 @@
+{
+  "slug": "claude-code-101",
+  "order": 5,
+  "title_zh": "Claude Code 入门",
+  "title_en": "Claude Code 101",
+  "tagline_zh": "学习如何在日常开发工作流中高效使用 Claude Code。",
+  "tagline_en": "Learn how to use Claude Code effectively in your daily development workflow.",
+  "summary_zh": "本课程面向刚入行的开发者，以及尚未接触过 AI 编程 Agent 的资深工程师。课程从安装讲到高级定制，覆盖 Claude Code 的完整上手路径，帮助你把它真正融入日常开发流程：理解 AI 编程 Agent 与聊天式 AI 工具的区别，发出第一个提示，掌握“探索 → 规划 → 编码 → 提交”的工作流，并通过 CLAUDE.md、子 Agent、Skills、MCP 与 Hooks 定制自己的环境。",
+  "summary_en": "Claude Code 101 is designed for developers who are either new to software engineering or experienced engineers who haven't yet explored AI coding agents. This course walks you through everything from installation to advanced customization, teaching you how to use Claude Code effectively in your daily workflow.",
+  "points_zh": [
+    "说明 AI 编程 Agent 与聊天式 AI 工具的区别",
+    "安装 Claude Code 并完成第一个提示",
+    "掌握 explore → plan → code → commit 日常流程",
+    "用 CLAUDE.md、Subagents、Skills、MCP、Hooks 定制工作流"
+  ],
+  "points_en": [
+    "Explain how AI coding agents differ from chat-based AI tools",
+    "Install Claude Code and complete your first prompt",
+    "Use the explore → plan → code → commit daily workflow",
+    "Customize your workflow with CLAUDE.md, subagents, Skills, MCP, and Hooks"
+  ],
+  "lesson_count": 13,
+  "duration_minutes": 60,
+  "duration_zh": "约 60 分钟",
+  "duration_en": "About 60 min",
+  "duration": "60 min",
+  "access": "login-required",
+  "outline_public": true,
+  "curriculum": [
+    {
+      "type": "section",
+      "title_en": "What is Claude Code?",
+      "title_zh": "什么是 Claude Code",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "What is Claude Code?",
+      "title_zh": "什么是 Claude Code",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "How Claude Code works",
+      "title_zh": "Claude Code 如何工作",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "section",
+      "title_en": "Your first prompt",
+      "title_zh": "你的第一个提示",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "Installing Claude Code",
+      "title_zh": "安装 Claude Code",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Your first prompt",
+      "title_zh": "你的第一个提示",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "section",
+      "title_en": "Daily workflows",
+      "title_zh": "日常工作流",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "The explore → plan → code → commit workflow",
+      "title_zh": "explore → plan → code → commit 工作流",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Context management",
+      "title_zh": "上下文管理",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Code review",
+      "title_zh": "代码审查",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "section",
+      "title_en": "Customizing Claude Code",
+      "title_zh": "定制 Claude Code",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "The CLAUDE.md file",
+      "title_zh": "CLAUDE.md 文件",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Subagents",
+      "title_zh": "Subagents（子智能体）",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Skills",
+      "title_zh": "Skills",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "MCP",
+      "title_zh": "MCP",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Hooks",
+      "title_zh": "Hooks",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "section",
+      "title_en": "Quiz",
+      "title_zh": "测验",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "Course quiz",
+      "title_zh": "课程测验",
+      "kind": "lesson-quiz"
+    }
+  ],
+  "source_url": "https://anthropic-partners.skilljar.com/path/claude-fde/claude-code-101",
+  "path_url": "https://anthropic-partners.skilljar.com/path/claude-fde",
+  "source_site": "Skilljar / Anthropic Education",
+  "fetched_at": "2026-11-29T18:50:55.792Z"
+}

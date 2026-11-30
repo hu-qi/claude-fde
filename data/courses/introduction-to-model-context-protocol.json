@@ -1,0 +1,143 @@
+{
+  "slug": "introduction-to-model-context-protocol",
+  "order": 7,
+  "title_zh": "Model Context Protocol 入门",
+  "title_en": "Introduction to Model Context Protocol",
+  "tagline_zh": "用 Python 从零构建 Model Context Protocol 服务器与客户端，掌握 MCP 的三大核心原语——工具、资源与提示。",
+  "tagline_en": "Learn to build Model Context Protocol servers and clients from scratch using Python. Master MCP's three core primitives—tools, resources, and prompts—to connect Claude with external services",
+  "summary_zh": "本课程系统讲解 Model Context Protocol（MCP），重点是用 Python SDK 同时构建 MCP 服务器与客户端。你将学习 MCP 的三大核心原语——工具（tools）、资源（resources）和提示（prompts），理解它们如何与 Claude 结合，从而无需编写大量集成代码就能构建强大的应用。课程还涵盖 MCP 架构如何把工具定义与执行负担从你的服务器转移到专门的 MCP 服务器，以及 MCP 与传输方式无关的通信系统和客户端/服务器之间的消息类型。",
+  "summary_en": "This course provides comprehensive coverage of the Model Context Protocol (MCP), focusing on building both MCP servers and clients using the Python SDK. You'll learn about MCP's three core primitives&mdash;tools, resources, and prompts&mdash;and understand how they integrate with Claude AI to create powerful applications without writing extensive integration code.",
+  "points_zh": [
+    "理解 MCP 架构与三大核心原语",
+    "用 Python SDK 搭建并检查 MCP 服务器",
+    "实现 MCP 客户端并调用工具、资源与提示",
+    "掌握与传输方式无关的消息通信模型"
+  ],
+  "points_en": [
+    "Understand the MCP architecture and its three core primitives",
+    "Build and inspect an MCP server with the Python SDK",
+    "Implement an MCP client that calls tools, resources, and prompts",
+    "Master the transport-agnostic message model"
+  ],
+  "lesson_count": 14,
+  "duration_minutes": 60,
+  "duration_zh": "约 60 分钟",
+  "duration_en": "About 60 min",
+  "duration": "60 min",
+  "access": "login-required",
+  "outline_public": true,
+  "curriculum": [
+    {
+      "type": "section",
+      "title_en": "Introduction",
+      "title_zh": "导论",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "Welcome to the course",
+      "title_zh": "欢迎来到本课程",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Introducing MCP",
+      "title_zh": "MCP 简介",
+      "kind": "lesson-video"
+    },
+    {
+      "type": "lesson",
+      "title_en": "MCP clients",
+      "title_zh": "MCP 客户端",
+      "kind": "lesson-video"
+    },
+    {
+      "type": "section",
+      "title_en": "Hands-on with MCP servers",
+      "title_zh": "MCP 服务器实战",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "Project setup",
+      "title_zh": "项目初始化",
+      "kind": "lesson-video"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Defining tools with MCP",
+      "title_zh": "用 MCP 定义工具",
+      "kind": "lesson-video"
+    },
+    {
+      "type": "lesson",
+      "title_en": "The server inspector",
+      "title_zh": "服务器检查器",
+      "kind": "lesson-video"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Course satisfaction survey",
+      "title_zh": "课程满意度调查",
+      "kind": "lesson-quiz"
+    },
+    {
+      "type": "section",
+      "title_en": "Connecting with MCP clients",
+      "title_zh": "连接 MCP 客户端",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "Implementing a client",
+      "title_zh": "实现客户端",
+      "kind": "lesson-video"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Defining resources",
+      "title_zh": "定义资源",
+      "kind": "lesson-video"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Accessing resources",
+      "title_zh": "访问资源",
+      "kind": "lesson-video"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Defining prompts",
+      "title_zh": "定义提示",
+      "kind": "lesson-video"
+    },
+    {
+      "type": "lesson",
+      "title_en": "Prompts in the client",
+      "title_zh": "客户端中的提示",
+      "kind": "lesson-video"
+    },
+    {
+      "type": "section",
+      "title_en": "Assessment and wrap Up",
+      "title_zh": "评估与收尾",
+      "kind": null
+    },
+    {
+      "type": "lesson",
+      "title_en": "Final assessment on MCP",
+      "title_zh": "MCP 最终评估",
+      "kind": "lesson-modular"
+    },
+    {
+      "type": "lesson",
+      "title_en": "MCP review",
+      "title_zh": "MCP 回顾",
+      "kind": "lesson-video"
+    }
+  ],
+  "source_url": "https://anthropic-partners.skilljar.com/path/claude-fde/introduction-to-model-context-protocol",
+  "path_url": "https://anthropic-partners.skilljar.com/path/claude-fde",
+  "source_site": "Skilljar / Anthropic Education",
+  "fetched_at": "2026-11-29T18:50:55.792Z"
+}
