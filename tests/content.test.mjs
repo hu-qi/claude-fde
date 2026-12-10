@@ -93,6 +93,7 @@ test("course pages show the published duration instead of the missing-source not
 
 test("zh and en course pages exist with required sections", () => {
   for (const slug of pathData.course_slugs) {
+    const c = readJson(`data/courses/${slug}.json`);
     const zh = read(`docs/courses/${slug}.md`);
     const en = read(`docs/en/courses/${slug}.md`);
     for (const [content, lang, source] of [
@@ -104,8 +105,14 @@ test("zh and en course pages exist with required sections", () => {
       assert.ok(content.includes(source), `${slug} ${lang} login-wall placeholder`);
       assert.ok(content.includes("## "), `${slug} ${lang} sections`);
     }
-    assert.ok(zh.includes("## 课程大纲"), `${slug} zh curriculum heading`);
-    assert.ok(en.includes("## Curriculum"), `${slug} en curriculum heading`);
+    if (c.outline_public) {
+      assert.ok(zh.includes("## 课程大纲"), `${slug} zh curriculum heading`);
+      assert.ok(en.includes("## Curriculum"), `${slug} en curriculum heading`);
+    } else {
+      // 非公开大纲课程不得输出空的大纲标题，改由「学习要点」节的注记说明。
+      assert.doesNotMatch(zh, /^## 课程大纲$/m, `${slug} zh must not emit a curriculum heading`);
+      assert.doesNotMatch(en, /^## Curriculum$/m, `${slug} en must not emit a curriculum heading`);
+    }
   }
 });
 
@@ -155,7 +162,7 @@ test("home raw HTML links carry the site base prefix", () => {
   }
 });
 
-test("course without a public outline reports no lesson count and no duplicated outline", () => {
+test("course without a public outline omits the curriculum section but keeps the placeholder", () => {
   const slug = "claude-platform-model-foundations";
   const c = readJson(`data/courses/${slug}.json`);
   assert.equal(c.outline_public, false, `${slug} outline_public`);
@@ -168,19 +175,56 @@ test("course without a public outline reports no lesson count and no duplicated 
   assert.ok(zh.includes("| 课时数 | 源站未公开 |"), `${slug} zh page must not print a lesson count`);
   assert.ok(en.includes("| Lessons | Not published by the source |"), `${slug} en page must not print a lesson count`);
 
-  // 「学习要点」与「课程大纲」两节不得是同一份列表（回填学习目标顶替大纲会造成重复）。
-  const zhPoints = zh.match(/## 学习要点\n\n([\s\S]*?)\n\n## /)[1];
-  const zhOutline = zh.match(/## 课程大纲\n\n([\s\S]*?)\n\n## /)[1];
-  assert.notEqual(zhOutline.trim(), zhPoints.trim(), `${slug} zh outline duplicates learning points`);
-  assert.ok(!zhOutline.includes("- "), `${slug} zh outline must not list learning points as lessons`);
-  const enPoints = en.match(/## What you will learn\n\n([\s\S]*?)\n\n## /)[1];
-  const enOutline = en.match(/## Curriculum\n\n([\s\S]*?)\n\n## /)[1];
-  assert.notEqual(enOutline.trim(), enPoints.trim(), `${slug} en outline duplicates learning points`);
-  assert.ok(!enOutline.includes("- "), `${slug} en outline must not list learning points as lessons`);
+  // 源站未公开大纲：不得输出空的大纲标题，也不得把学习目标当作课时清单。
+  assert.doesNotMatch(zh, /^## 课程大纲$/m, `${slug} zh must not emit an empty curriculum heading`);
+  assert.doesNotMatch(en, /^## Curriculum$/m, `${slug} en must not emit an empty curriculum heading`);
+  assert.doesNotMatch(zh, /^## 课程大纲\n\n?$/m, `${slug} zh empty curriculum heading`);
+  assert.doesNotMatch(zh, /^### /m, `${slug} zh must not list lessons`);
+  assert.doesNotMatch(en, /^### /m, `${slug} en must not list lessons`);
 
-  // 课时大纲快照同样不得把学习目标当作课时清单。
+  // 缺省说明要保留（不静默省略），中英文对称。
+  assert.ok(zh.includes("源站未公开本模块的课时大纲"), `${slug} zh page must explain the missing outline`);
+  assert.ok(en.includes("does not publish a curriculum outline"), `${slug} en page must explain the missing outline`);
+
+  // 登录墙占位与源站入口链接仍保留。
+  assert.ok(zh.includes("原文需登录，暂未收录"), `${slug} zh login-wall placeholder`);
+  assert.ok(en.includes("Login required — not included"), `${slug} en login-wall placeholder`);
+  assert.ok(zh.includes(c.source_url), `${slug} zh source link`);
+  assert.ok(en.includes(c.source_url), `${slug} en source link`);
+
+  // 「学习要点」仍是学习目标列表，不被大纲复写。
+  const zhPoints = zh.match(/## 学习要点\n\n([\s\S]*?)\n\n(?:## |$)/)[1];
+  for (const point of c.points_zh) {
+    assert.ok(zhPoints.includes(point), `${slug} zh page missing learning point: ${point}`);
+  }
+  assert.ok(!zhPoints.includes("### "), `${slug} zh learning points must not carry lesson headings`);
+
+  // 课时大纲快照同样不得把学习目标当作课时清单，也不得含空大纲标题。
   const snapshot = read(`data/lessons/${slug}.md`);
+  assert.ok(snapshot.includes("原文需登录，暂未收录"), `${slug} lesson snapshot placeholder`);
+  assert.ok(snapshot.includes(c.source_url), `${slug} lesson snapshot source link`);
+  assert.doesNotMatch(snapshot, /^## 课程大纲$/m, `${slug} lesson snapshot must not emit a curriculum heading`);
   assert.doesNotMatch(snapshot, /^- /m, `${slug} lesson snapshot must not list learning points as lessons`);
+});
+
+test("public outline courses still list every lesson under the curriculum heading", () => {
+  for (const slug of pathData.course_slugs) {
+    const c = readJson(`data/courses/${slug}.json`);
+    if (!c.outline_public) continue;
+    const zh = read(`docs/courses/${slug}.md`);
+    const en = read(`docs/en/courses/${slug}.md`);
+    const zhSection = zh.match(/## 课程大纲\n\n([\s\S]*?)\n\n## /);
+    const enSection = en.match(/## Curriculum\n\n([\s\S]*?)\n\n## /);
+    assert.ok(zhSection, `${slug} zh curriculum section`);
+    assert.ok(enSection, `${slug} en curriculum section`);
+    for (const item of c.curriculum) {
+      const zhTitle = item.title_zh || item.title_en;
+      assert.ok(zhSection[1].includes(zhTitle), `${slug} zh curriculum missing: ${zhTitle}`);
+      assert.ok(enSection[1].includes(item.title_en), `${slug} en curriculum missing: ${item.title_en}`);
+    }
+    assert.doesNotMatch(zhSection[1], /源站未公开/, `${slug} zh public curriculum must list lessons`);
+    assert.doesNotMatch(enSection[1], /does not publish/, `${slug} en public curriculum must list lessons`);
+  }
 });
 
 test("home and course index pages show the total published duration", () => {
