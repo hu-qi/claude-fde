@@ -67,19 +67,19 @@ function outlineMd(lang, curriculum) {
 }
 
 function outlineSection(lang, c) {
+  // 源站未公开课时大纲：不输出空的「课程大纲」标题，改用 outlineNote() 在「学习要点」节内说明。
+  if (c.outline_public === false) return "";
   const heading = lang === "zh" ? "## 课程大纲" : "## Curriculum";
-  if (c.outline_public === false) {
-    // 源站未公开课时大纲：不把学习目标当作课时清单重复列出（「学习要点」一节已呈现）。
-    const note =
-      lang === "zh"
-        ? "源站未公开本模块的课时大纲，因此不列出课时清单；公开学习目标见上文「学习要点」。"
-        : 'The source does not publish a curriculum outline for this module, so no lesson list is shown; the public learning objectives are listed under "What you will learn" above.';
-    return `${heading}\n\n${note}`;
-  }
   const outline = outlineMd(lang, c.curriculum);
   const fallback =
     lang === "zh" ? "源站未公开课时大纲。" : "The source does not publish a curriculum outline.";
   return `${heading}\n\n${outline || fallback}`;
+}
+
+function outlineNote(lang) {
+  return lang === "zh"
+    ? "> 注：源站未公开本模块的课时大纲，因此不列出课时清单。"
+    : "> Note: the source does not publish a curriculum outline for this module, so no lesson list is shown.";
 }
 
 function lessonPlaceholder(lang, c) {
@@ -97,77 +97,31 @@ Lesson bodies, videos and quizzes are available only after registering (free) an
 :::`;
 }
 
+function learningPoints(lang, c) {
+  const points = (lang === "zh" ? c.points_zh : c.points_en) || [];
+  const fallback = lang === "zh" ? "- 详见源站课程页。" : "- See the source course page for details.";
+  const list = points.map((p) => `- ${p}`).join("\n") || fallback;
+  const heading = lang === "zh" ? "## 学习要点" : "## What you will learn";
+  // 未公开大纲时，用一句注记说明为何没有课时清单（不静默省略该信息）。
+  const note = c.outline_public === false ? `\n\n${outlineNote(lang)}` : "";
+  return `${heading}\n\n${list}${note}`;
+}
+
 function coursePage(lang, c) {
-  if (lang === "zh") {
-    const outline = outlineSection("zh", c);
-    const points = (c.points_zh || []).map((p) => `- ${p}`).join("\n");
-    return `---
-title: "${escapeYaml(c.title_zh)}"
-description: "${escapeYaml(c.tagline_zh)}"
-order: ${c.order}
----
-
-# 第 ${c.order} 门 · ${c.title_zh}
-
-> ${c.tagline_zh}
-
-## 课程概览
-
-${c.summary_zh}
-
-| 项目 | 信息 |
-| --- | --- |
-| 课程顺序 | 第 ${c.order} / ${courses.length} 门 |
-| 课时数 | ${c.lesson_count ?? "源站未公开"} |
-| 预计时长 | ${c.duration_zh ?? "源站未公开"} |
-| 访问方式 | 课时需注册并登录 Skilljar（免费） |
-| 源站页面 | [${c.title_en}](${c.source_url}) |
-
-## 学习要点
-
-${points || "- 详见源站课程页。"}
-
-${outline}
-
-${lessonPlaceholder("zh", c)}
-
-${sourceFooter("zh", c)}
-`;
-  }
-  const outline = outlineSection("en", c);
-  const points = (c.points_en || []).map((p) => `- ${p}`).join("\n");
-  return `---
-title: "${escapeYaml(c.title_en)}"
-description: "${escapeYaml(c.tagline_en)}"
-order: ${c.order}
----
-
-# Course ${c.order} · ${c.title_en}
-
-> ${c.tagline_en}
-
-## Overview
-
-${c.summary_en}
-
-| Item | Detail |
-| --- | --- |
-| Position | Course ${c.order} of ${courses.length} |
-| Lessons | ${c.lesson_count ?? "Not published by the source"} |
-| Estimated time | ${c.duration_en ?? "Not published by the source"} |
-| Access | Lessons require a free Skilljar account and sign-in |
-| Source | [${c.title_en}](${c.source_url}) |
-
-## What you will learn
-
-${points || "- See the source course page for details."}
-
-${outline}
-
-${lessonPlaceholder("en", c)}
-
-${sourceFooter("en", c)}
-`;
+  const zh = lang === "zh";
+  const blocks = [
+    `---\ntitle: "${escapeYaml(zh ? c.title_zh : c.title_en)}"\ndescription: "${escapeYaml(zh ? c.tagline_zh : c.tagline_en)}"\norder: ${c.order}\n---`,
+    zh ? `# 第 ${c.order} 门 · ${c.title_zh}` : `# Course ${c.order} · ${c.title_en}`,
+    `> ${zh ? c.tagline_zh : c.tagline_en}`,
+    zh
+      ? `## 课程概览\n\n${c.summary_zh}\n\n| 项目 | 信息 |\n| --- | --- |\n| 课程顺序 | 第 ${c.order} / ${courses.length} 门 |\n| 课时数 | ${c.lesson_count ?? "源站未公开"} |\n| 预计时长 | ${c.duration_zh ?? "源站未公开"} |\n| 访问方式 | 课时需注册并登录 Skilljar（免费） |\n| 源站页面 | [${c.title_en}](${c.source_url}) |`
+      : `## Overview\n\n${c.summary_en}\n\n| Item | Detail |\n| --- | --- |\n| Position | Course ${c.order} of ${courses.length} |\n| Lessons | ${c.lesson_count ?? "Not published by the source"} |\n| Estimated time | ${c.duration_en ?? "Not published by the source"} |\n| Access | Lessons require a free Skilljar account and sign-in |\n| Source | [${c.title_en}](${c.source_url}) |`,
+    learningPoints(lang, c),
+    outlineSection(lang, c),
+    lessonPlaceholder(lang, c),
+    sourceFooter(lang, c)
+  ];
+  return `${blocks.filter(Boolean).join("\n\n")}\n`;
 }
 
 function homePage(lang) {

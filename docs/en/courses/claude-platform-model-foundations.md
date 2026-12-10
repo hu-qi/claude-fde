@@ -27,9 +27,7 @@ For recurring work, team projects, and deliverables that require a high-quality 
 - Choose a model by weighing quality, speed, and throughput
 - Manage context limits and use memory features for cross-session continuity
 
-## Curriculum
-
-The source does not publish a curriculum outline for this module, so no lesson list is shown; the public learning objectives are listed under "What you will learn" above.
+> Note: the source does not publish a curriculum outline for this module, so no lesson list is shown.
 
 ## Lesson Content
 
